@@ -1,0 +1,4410 @@
+{
+  "kind": "PythonProgram",
+  "line": 1,
+  "column": 1,
+  "children": [
+    {
+      "kind": "FromImportStatement",
+      "line": 1,
+      "column": 1,
+      "module": "flask",
+      "names": [
+        "Flask",
+        "render_template",
+        "request",
+        "redirect",
+        "url_for"
+      ]
+    },
+    {
+      "kind": "FromImportStatement",
+      "line": 2,
+      "column": 1,
+      "module": "werkzeug.utils",
+      "names": [
+        "secure_filename"
+      ]
+    },
+    {
+      "kind": "ImportStatement",
+      "line": 3,
+      "column": 1,
+      "modules": [
+        "os"
+      ]
+    },
+    {
+      "kind": "ImportStatement",
+      "line": 4,
+      "column": 1,
+      "modules": [
+        "pprint"
+      ]
+    },
+    {
+      "kind": "ImportStatement",
+      "line": 5,
+      "column": 1,
+      "modules": [
+        "re"
+      ]
+    },
+    {
+      "kind": "ImportStatement",
+      "line": 6,
+      "column": 1,
+      "modules": [
+        "subprocess"
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 8,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 8,
+          "column": 1,
+          "identifier": "BASE_DIR"
+        },
+        {
+          "kind": "CallExpression",
+          "line": 8,
+          "column": 27,
+          "keywords": [
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 8,
+              "column": 19,
+              "name": "dirname",
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 8,
+                  "column": 14,
+                  "name": "path",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 8,
+                      "column": 12,
+                      "identifier": "os"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "CallExpression",
+              "line": 8,
+              "column": 43,
+              "keywords": [
+              ],
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 8,
+                  "column": 35,
+                  "name": "abspath",
+                  "children": [
+                    {
+                      "kind": "AttributeAccess",
+                      "line": 8,
+                      "column": 30,
+                      "name": "path",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 8,
+                          "column": 28,
+                          "identifier": "os"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Name",
+                  "line": 8,
+                  "column": 44,
+                  "identifier": "__file__"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 9,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 9,
+          "column": 1,
+          "identifier": "PROJECT_ROOT"
+        },
+        {
+          "kind": "CallExpression",
+          "line": 9,
+          "column": 31,
+          "keywords": [
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 9,
+              "column": 23,
+              "name": "dirname",
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 9,
+                  "column": 18,
+                  "name": "path",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 9,
+                      "column": 16,
+                      "identifier": "os"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "Name",
+              "line": 9,
+              "column": 32,
+              "identifier": "BASE_DIR"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 10,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 10,
+          "column": 1,
+          "identifier": "SOURCE_DIR"
+        },
+        {
+          "kind": "CallExpression",
+          "line": 10,
+          "column": 26,
+          "keywords": [
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 10,
+              "column": 21,
+              "name": "join",
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 10,
+                  "column": 16,
+                  "name": "path",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 10,
+                      "column": 14,
+                      "identifier": "os"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "Name",
+              "line": 10,
+              "column": 27,
+              "identifier": "PROJECT_ROOT"
+            },
+            {
+              "kind": "Literal",
+              "line": 10,
+              "column": 41,
+              "value": "flask_app"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 11,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 11,
+          "column": 1,
+          "identifier": "SOURCE_APP_PATH"
+        },
+        {
+          "kind": "CallExpression",
+          "line": 11,
+          "column": 31,
+          "keywords": [
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 11,
+              "column": 26,
+              "name": "join",
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 11,
+                  "column": 21,
+                  "name": "path",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 11,
+                      "column": 19,
+                      "identifier": "os"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "Name",
+              "line": 11,
+              "column": 32,
+              "identifier": "SOURCE_DIR"
+            },
+            {
+              "kind": "Literal",
+              "line": 11,
+              "column": 44,
+              "value": "app.py"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 12,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 12,
+          "column": 1,
+          "identifier": "UPLOAD_FOLDER"
+        },
+        {
+          "kind": "CallExpression",
+          "line": 12,
+          "column": 29,
+          "keywords": [
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 12,
+              "column": 24,
+              "name": "join",
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 12,
+                  "column": 19,
+                  "name": "path",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 12,
+                      "column": 17,
+                      "identifier": "os"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "Name",
+              "line": 12,
+              "column": 30,
+              "identifier": "SOURCE_DIR"
+            },
+            {
+              "kind": "Literal",
+              "line": 12,
+              "column": 42,
+              "value": "static"
+            },
+            {
+              "kind": "Literal",
+              "line": 12,
+              "column": 52,
+              "value": "uploads"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 16,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 16,
+          "column": 1,
+          "identifier": "app"
+        },
+        {
+          "kind": "CallExpression",
+          "line": 16,
+          "column": 12,
+          "keywords": [
+            "template_folder",
+            "static_folder",
+            "static_url_path"
+          ],
+          "children": [
+            {
+              "kind": "Name",
+              "line": 16,
+              "column": 7,
+              "identifier": "Flask"
+            },
+            {
+              "kind": "Name",
+              "line": 17,
+              "column": 5,
+              "identifier": "__name__"
+            },
+            {
+              "kind": "CallExpression",
+              "line": 18,
+              "column": 33,
+              "keywords": [
+              ],
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 18,
+                  "column": 28,
+                  "name": "join",
+                  "children": [
+                    {
+                      "kind": "AttributeAccess",
+                      "line": 18,
+                      "column": 23,
+                      "name": "path",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 18,
+                          "column": 21,
+                          "identifier": "os"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Name",
+                  "line": 18,
+                  "column": 34,
+                  "identifier": "SOURCE_DIR"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 18,
+                  "column": 46,
+                  "value": "templates"
+                }
+              ]
+            },
+            {
+              "kind": "CallExpression",
+              "line": 19,
+              "column": 31,
+              "keywords": [
+              ],
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 19,
+                  "column": 26,
+                  "name": "join",
+                  "children": [
+                    {
+                      "kind": "AttributeAccess",
+                      "line": 19,
+                      "column": 21,
+                      "name": "path",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 19,
+                          "column": 19,
+                          "identifier": "os"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Name",
+                  "line": 19,
+                  "column": 32,
+                  "identifier": "SOURCE_DIR"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 19,
+                  "column": 44,
+                  "value": "static"
+                }
+              ]
+            },
+            {
+              "kind": "Literal",
+              "line": 20,
+              "column": 21,
+              "value": "/static"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 22,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Subscript",
+          "line": 22,
+          "column": 11,
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 22,
+              "column": 4,
+              "name": "config",
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 22,
+                  "column": 1,
+                  "identifier": "app"
+                }
+              ]
+            },
+            {
+              "kind": "Literal",
+              "line": 22,
+              "column": 12,
+              "value": "UPLOAD_FOLDER"
+            }
+          ]
+        },
+        {
+          "kind": "Name",
+          "line": 22,
+          "column": 31,
+          "identifier": "UPLOAD_FOLDER"
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 23,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 23,
+          "column": 1,
+          "identifier": "AUTO_REGENERATE"
+        },
+        {
+          "kind": "Literal",
+          "line": 23,
+          "column": 19,
+          "value": true
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 27,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 27,
+          "column": 1,
+          "identifier": "products"
+        },
+        {
+          "kind": "ListLiteral",
+          "line": 27,
+          "column": 12,
+          "children": [
+            {
+              "kind": "DictLiteral",
+              "line": 27,
+              "column": 13,
+              "entryCount": 4,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 27,
+                  "column": 14,
+                  "value": "name"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 27,
+                  "column": 22,
+                  "value": "Laptop"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 28,
+                  "column": 3,
+                  "value": "price"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 28,
+                  "column": 12,
+                  "value": 900.0
+                },
+                {
+                  "kind": "Literal",
+                  "line": 29,
+                  "column": 3,
+                  "value": "description"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 29,
+                  "column": 18,
+                  "value": "A development laptop used as the first compiler data sample."
+                },
+                {
+                  "kind": "Literal",
+                  "line": 30,
+                  "column": 3,
+                  "value": "image"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 30,
+                  "column": 12,
+                  "value": null
+                }
+              ]
+            },
+            {
+              "kind": "DictLiteral",
+              "line": 31,
+              "column": 2,
+              "entryCount": 4,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 31,
+                  "column": 3,
+                  "value": "name"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 31,
+                  "column": 11,
+                  "value": "Phone"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 32,
+                  "column": 3,
+                  "value": "price"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 32,
+                  "column": 12,
+                  "value": 350.0
+                },
+                {
+                  "kind": "Literal",
+                  "line": 33,
+                  "column": 3,
+                  "value": "description"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 33,
+                  "column": 18,
+                  "value": "A smart phone rendered from Python data through the Jinja AST."
+                },
+                {
+                  "kind": "Literal",
+                  "line": 34,
+                  "column": 3,
+                  "value": "image"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 34,
+                  "column": 12,
+                  "value": null
+                }
+              ]
+            },
+            {
+              "kind": "DictLiteral",
+              "line": 35,
+              "column": 2,
+              "entryCount": 4,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 35,
+                  "column": 3,
+                  "value": "name"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 35,
+                  "column": 11,
+                  "value": "Camera"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 36,
+                  "column": 3,
+                  "value": "price"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 36,
+                  "column": 12,
+                  "value": 520.0
+                },
+                {
+                  "kind": "Literal",
+                  "line": 37,
+                  "column": 3,
+                  "value": "description"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 37,
+                  "column": 18,
+                  "value": "A camera item proving that generation is not hardcoded in Java."
+                },
+                {
+                  "kind": "Literal",
+                  "line": 38,
+                  "column": 3,
+                  "value": "image"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 38,
+                  "column": 12,
+                  "value": null
+                }
+              ]
+            },
+            {
+              "kind": "DictLiteral",
+              "line": 39,
+              "column": 2,
+              "entryCount": 4,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 39,
+                  "column": 3,
+                  "value": "name"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 39,
+                  "column": 11,
+                  "value": "phone94"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 40,
+                  "column": 3,
+                  "value": "price"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 40,
+                  "column": 12,
+                  "value": "546346"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 41,
+                  "column": 3,
+                  "value": "description"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 41,
+                  "column": 18,
+                  "value": "fgdfgdfgdfg"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 42,
+                  "column": 3,
+                  "value": "image"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 42,
+                  "column": 12,
+                  "value": "ChatGPT_Image_Jan_3_2026_03_29_22_AM.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 47,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 47,
+          "column": 1,
+          "identifier": "compiler_pages"
+        },
+        {
+          "kind": "ListLiteral",
+          "line": 47,
+          "column": 18,
+          "children": [
+            {
+              "kind": "DictLiteral",
+              "line": 48,
+              "column": 5,
+              "entryCount": 3,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 49,
+                  "column": 9,
+                  "value": "template"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 49,
+                  "column": 21,
+                  "value": "index.jinja"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 50,
+                  "column": 9,
+                  "value": "output"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 50,
+                  "column": 19,
+                  "value": "index.html"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 51,
+                  "column": 9,
+                  "value": "context"
+                },
+                {
+                  "kind": "DictLiteral",
+                  "line": 51,
+                  "column": 20,
+                  "entryCount": 7,
+                  "children": [
+                    {
+                      "kind": "Literal",
+                      "line": 52,
+                      "column": 13,
+                      "value": "products"
+                    },
+                    {
+                      "kind": "Name",
+                      "line": 52,
+                      "column": 25,
+                      "identifier": "products"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 53,
+                      "column": 13,
+                      "value": "asset_prefix"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 53,
+                      "column": 29,
+                      "value": ""
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 54,
+                      "column": 13,
+                      "value": "add_url"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 54,
+                      "column": 24,
+                      "value": "add_product.html"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 55,
+                      "column": 13,
+                      "value": "details_prefix"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 55,
+                      "column": 31,
+                      "value": "product_details.html?index="
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 56,
+                      "column": 13,
+                      "value": "edit_prefix"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 56,
+                      "column": 28,
+                      "value": "edit_product.html?index="
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 57,
+                      "column": 13,
+                      "value": "delete_prefix"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 57,
+                      "column": 30,
+                      "value": "#delete-"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 58,
+                      "column": 13,
+                      "value": "image_prefix"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 58,
+                      "column": 29,
+                      "value": "uploads/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "DictLiteral",
+              "line": 61,
+              "column": 5,
+              "entryCount": 3,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 62,
+                  "column": 9,
+                  "value": "template"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 62,
+                  "column": 21,
+                  "value": "add_product.jinja"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 63,
+                  "column": 9,
+                  "value": "output"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 63,
+                  "column": 19,
+                  "value": "add_product.html"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 64,
+                  "column": 9,
+                  "value": "context"
+                },
+                {
+                  "kind": "DictLiteral",
+                  "line": 64,
+                  "column": 20,
+                  "entryCount": 3,
+                  "children": [
+                    {
+                      "kind": "Literal",
+                      "line": 65,
+                      "column": 13,
+                      "value": "asset_prefix"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 65,
+                      "column": 29,
+                      "value": ""
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 66,
+                      "column": 13,
+                      "value": "back_url"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 66,
+                      "column": 25,
+                      "value": "index.html"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 67,
+                      "column": 13,
+                      "value": "form_action"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 67,
+                      "column": 28,
+                      "value": "#"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "DictLiteral",
+              "line": 70,
+              "column": 5,
+              "entryCount": 3,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 71,
+                  "column": 9,
+                  "value": "template"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 71,
+                  "column": 21,
+                  "value": "edit_product.jinja"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 72,
+                  "column": 9,
+                  "value": "output"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 72,
+                  "column": 19,
+                  "value": "edit_product.html"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 73,
+                  "column": 9,
+                  "value": "context"
+                },
+                {
+                  "kind": "DictLiteral",
+                  "line": 73,
+                  "column": 20,
+                  "entryCount": 5,
+                  "children": [
+                    {
+                      "kind": "Literal",
+                      "line": 74,
+                      "column": 13,
+                      "value": "product"
+                    },
+                    {
+                      "kind": "Subscript",
+                      "line": 74,
+                      "column": 32,
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 74,
+                          "column": 24,
+                          "identifier": "products"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 74,
+                          "column": 33,
+                          "value": 0.0
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 75,
+                      "column": 13,
+                      "value": "index"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 75,
+                      "column": 22,
+                      "value": 0.0
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 76,
+                      "column": 13,
+                      "value": "asset_prefix"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 76,
+                      "column": 29,
+                      "value": ""
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 77,
+                      "column": 13,
+                      "value": "back_url"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 77,
+                      "column": 25,
+                      "value": "index.html"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 78,
+                      "column": 13,
+                      "value": "form_action"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 78,
+                      "column": 28,
+                      "value": "#"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "DictLiteral",
+              "line": 81,
+              "column": 5,
+              "entryCount": 3,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 82,
+                  "column": 9,
+                  "value": "template"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 82,
+                  "column": 21,
+                  "value": "product_details.jinja"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 83,
+                  "column": 9,
+                  "value": "output"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 83,
+                  "column": 19,
+                  "value": "product_details.html"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 84,
+                  "column": 9,
+                  "value": "context"
+                },
+                {
+                  "kind": "DictLiteral",
+                  "line": 84,
+                  "column": 20,
+                  "entryCount": 7,
+                  "children": [
+                    {
+                      "kind": "Literal",
+                      "line": 85,
+                      "column": 13,
+                      "value": "product"
+                    },
+                    {
+                      "kind": "Subscript",
+                      "line": 85,
+                      "column": 32,
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 85,
+                          "column": 24,
+                          "identifier": "products"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 85,
+                          "column": 33,
+                          "value": 0.0
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 86,
+                      "column": 13,
+                      "value": "index"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 86,
+                      "column": 22,
+                      "value": 0.0
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 87,
+                      "column": 13,
+                      "value": "asset_prefix"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 87,
+                      "column": 29,
+                      "value": ""
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 88,
+                      "column": 13,
+                      "value": "back_url"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 88,
+                      "column": 25,
+                      "value": "index.html"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 89,
+                      "column": 13,
+                      "value": "edit_url"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 89,
+                      "column": 25,
+                      "value": "edit_product.html"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 90,
+                      "column": 13,
+                      "value": "delete_action"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 90,
+                      "column": 30,
+                      "value": "#"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 91,
+                      "column": 13,
+                      "value": "image_prefix"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 91,
+                      "column": 29,
+                      "value": "uploads/"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 98,
+      "column": 1,
+      "name": "persist_products_to_source",
+      "parameters": [
+      ],
+      "children": [
+        {
+          "kind": "Assignment",
+          "line": 99,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 99,
+              "column": 5,
+              "identifier": "source_file"
+            },
+            {
+              "kind": "CallExpression",
+              "line": 99,
+              "column": 23,
+              "keywords": [
+                "encoding"
+              ],
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 99,
+                  "column": 19,
+                  "identifier": "open"
+                },
+                {
+                  "kind": "Name",
+                  "line": 99,
+                  "column": 24,
+                  "identifier": "SOURCE_APP_PATH"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 99,
+                  "column": 41,
+                  "value": "r"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 99,
+                  "column": 55,
+                  "value": "utf-8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "Assignment",
+          "line": 100,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 100,
+              "column": 5,
+              "identifier": "source"
+            },
+            {
+              "kind": "CallExpression",
+              "line": 100,
+              "column": 30,
+              "keywords": [
+              ],
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 100,
+                  "column": 25,
+                  "name": "read",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 100,
+                      "column": 14,
+                      "identifier": "source_file"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "ExpressionStatement",
+          "line": 101,
+          "column": 5,
+          "children": [
+            {
+              "kind": "CallExpression",
+              "line": 101,
+              "column": 22,
+              "keywords": [
+              ],
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 101,
+                  "column": 16,
+                  "name": "close",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 101,
+                      "column": 5,
+                      "identifier": "source_file"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "Assignment",
+          "line": 103,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 103,
+              "column": 5,
+              "identifier": "serialized"
+            },
+            {
+              "kind": "CallExpression",
+              "line": 103,
+              "column": 32,
+              "keywords": [
+                "width",
+                "sort_dicts"
+              ],
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 103,
+                  "column": 24,
+                  "name": "pformat",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 103,
+                      "column": 18,
+                      "identifier": "pprint"
+                    }
+                  ]
+                },
+                {
+                  "kind": "Name",
+                  "line": 103,
+                  "column": 33,
+                  "identifier": "products"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 103,
+                  "column": 49,
+                  "value": 100.0
+                },
+                {
+                  "kind": "Literal",
+                  "line": 103,
+                  "column": 65,
+                  "value": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "Assignment",
+          "line": 104,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 104,
+              "column": 5,
+              "identifier": "replacement"
+            },
+            {
+              "kind": "BinaryExpression",
+              "line": 104,
+              "column": 73,
+              "operator": "+",
+              "children": [
+                {
+                  "kind": "BinaryExpression",
+                  "line": 104,
+                  "column": 60,
+                  "operator": "+",
+                  "children": [
+                    {
+                      "kind": "Literal",
+                      "line": 104,
+                      "column": 19,
+                      "value": "# BEGIN COMPILER PRODUCTS\nproducts = "
+                    },
+                    {
+                      "kind": "Name",
+                      "line": 104,
+                      "column": 62,
+                      "identifier": "serialized"
+                    }
+                  ]
+                },
+                {
+                  "kind": "Literal",
+                  "line": 104,
+                  "column": 75,
+                  "value": "\n# END COMPILER PRODUCTS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "Assignment",
+          "line": 105,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 105,
+              "column": 5,
+              "identifier": "pattern"
+            },
+            {
+              "kind": "Literal",
+              "line": 105,
+              "column": 15,
+              "value": "(?ms)^# BEGIN COMPILER PRODUCTS\n.*?^# END COMPILER PRODUCTS$"
+            }
+          ]
+        },
+        {
+          "kind": "Assignment",
+          "line": 106,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 106,
+              "column": 5,
+              "identifier": "updated_source"
+            },
+            {
+              "kind": "CallExpression",
+              "line": 106,
+              "column": 28,
+              "keywords": [
+                "count",
+                "flags"
+              ],
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 106,
+                  "column": 24,
+                  "name": "sub",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 106,
+                      "column": 22,
+                      "identifier": "re"
+                    }
+                  ]
+                },
+                {
+                  "kind": "Name",
+                  "line": 106,
+                  "column": 29,
+                  "identifier": "pattern"
+                },
+                {
+                  "kind": "Name",
+                  "line": 106,
+                  "column": 38,
+                  "identifier": "replacement"
+                },
+                {
+                  "kind": "Name",
+                  "line": 106,
+                  "column": 51,
+                  "identifier": "source"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 106,
+                  "column": 65,
+                  "value": 1.0
+                },
+                {
+                  "kind": "AttributeAccess",
+                  "line": 106,
+                  "column": 76,
+                  "name": "S",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 106,
+                      "column": 74,
+                      "identifier": "re"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "Assignment",
+          "line": 108,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 108,
+              "column": 5,
+              "identifier": "target_file"
+            },
+            {
+              "kind": "CallExpression",
+              "line": 108,
+              "column": 23,
+              "keywords": [
+                "encoding"
+              ],
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 108,
+                  "column": 19,
+                  "identifier": "open"
+                },
+                {
+                  "kind": "Name",
+                  "line": 108,
+                  "column": 24,
+                  "identifier": "SOURCE_APP_PATH"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 108,
+                  "column": 41,
+                  "value": "w"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 108,
+                  "column": 55,
+                  "value": "utf-8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "ExpressionStatement",
+          "line": 109,
+          "column": 5,
+          "children": [
+            {
+              "kind": "CallExpression",
+              "line": 109,
+              "column": 22,
+              "keywords": [
+              ],
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 109,
+                  "column": 16,
+                  "name": "write",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 109,
+                      "column": 5,
+                      "identifier": "target_file"
+                    }
+                  ]
+                },
+                {
+                  "kind": "Name",
+                  "line": 109,
+                  "column": 23,
+                  "identifier": "updated_source"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "ExpressionStatement",
+          "line": 110,
+          "column": 5,
+          "children": [
+            {
+              "kind": "CallExpression",
+              "line": 110,
+              "column": 22,
+              "keywords": [
+              ],
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 110,
+                  "column": 16,
+                  "name": "close",
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 110,
+                      "column": 5,
+                      "identifier": "target_file"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 113,
+      "column": 1,
+      "name": "regenerate_static_output",
+      "parameters": [
+      ],
+      "children": [
+        {
+          "kind": "Assignment",
+          "line": 114,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 114,
+              "column": 5,
+              "identifier": "jar_path"
+            },
+            {
+              "kind": "CallExpression",
+              "line": 114,
+              "column": 28,
+              "keywords": [
+              ],
+              "children": [
+                {
+                  "kind": "AttributeAccess",
+                  "line": 114,
+                  "column": 23,
+                  "name": "join",
+                  "children": [
+                    {
+                      "kind": "AttributeAccess",
+                      "line": 114,
+                      "column": 18,
+                      "name": "path",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 114,
+                          "column": 16,
+                          "identifier": "os"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Name",
+                  "line": 114,
+                  "column": 29,
+                  "identifier": "PROJECT_ROOT"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 114,
+                  "column": 43,
+                  "value": "build"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 114,
+                  "column": 52,
+                  "value": "flask-jinja-compiler.jar"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "IfStatement",
+          "line": 115,
+          "column": 5,
+          "children": [
+            {
+              "kind": "IfBranch",
+              "line": 115,
+              "column": 5,
+              "children": [
+                {
+                  "kind": "CallExpression",
+                  "line": 115,
+                  "column": 22,
+                  "keywords": [
+                  ],
+                  "children": [
+                    {
+                      "kind": "AttributeAccess",
+                      "line": 115,
+                      "column": 15,
+                      "name": "exists",
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 115,
+                          "column": 10,
+                          "name": "path",
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 115,
+                              "column": 8,
+                              "identifier": "os"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "Name",
+                      "line": 115,
+                      "column": 23,
+                      "identifier": "jar_path"
+                    }
+                  ]
+                },
+                {
+                  "kind": "Assignment",
+                  "line": 116,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 116,
+                      "column": 9,
+                      "identifier": "result"
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 116,
+                      "column": 32,
+                      "keywords": [
+                        "cwd",
+                        "capture_output",
+                        "text"
+                      ],
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 116,
+                          "column": 28,
+                          "name": "run",
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 116,
+                              "column": 18,
+                              "identifier": "subprocess"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "ListLiteral",
+                          "line": 117,
+                          "column": 13,
+                          "children": [
+                            {
+                              "kind": "Literal",
+                              "line": 117,
+                              "column": 14,
+                              "value": "java"
+                            },
+                            {
+                              "kind": "Literal",
+                              "line": 117,
+                              "column": 22,
+                              "value": "-jar"
+                            },
+                            {
+                              "kind": "Name",
+                              "line": 117,
+                              "column": 30,
+                              "identifier": "jar_path"
+                            },
+                            {
+                              "kind": "Name",
+                              "line": 117,
+                              "column": 40,
+                              "identifier": "PROJECT_ROOT"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "Name",
+                          "line": 118,
+                          "column": 17,
+                          "identifier": "PROJECT_ROOT"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 119,
+                          "column": 28,
+                          "value": true
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 120,
+                          "column": 18,
+                          "value": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "IfStatement",
+                  "line": 122,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "IfBranch",
+                      "line": 122,
+                      "column": 9,
+                      "children": [
+                        {
+                          "kind": "BinaryExpression",
+                          "line": 122,
+                          "column": 30,
+                          "operator": "!=",
+                          "children": [
+                            {
+                              "kind": "AttributeAccess",
+                              "line": 122,
+                              "column": 18,
+                              "name": "returncode",
+                              "children": [
+                                {
+                                  "kind": "Name",
+                                  "line": 122,
+                                  "column": 12,
+                                  "identifier": "result"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "Literal",
+                              "line": 122,
+                              "column": 33,
+                              "value": 0.0
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "ExpressionStatement",
+                          "line": 123,
+                          "column": 13,
+                          "children": [
+                            {
+                              "kind": "CallExpression",
+                              "line": 123,
+                              "column": 18,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "Name",
+                                  "line": 123,
+                                  "column": 13,
+                                  "identifier": "print"
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 123,
+                                  "column": 19,
+                                  "value": "Automatic regeneration failed. Run RUN_COMPILER.bat manually."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "ExpressionStatement",
+                          "line": 124,
+                          "column": 13,
+                          "children": [
+                            {
+                              "kind": "CallExpression",
+                              "line": 124,
+                              "column": 18,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "Name",
+                                  "line": 124,
+                                  "column": 13,
+                                  "identifier": "print"
+                                },
+                                {
+                                  "kind": "AttributeAccess",
+                                  "line": 124,
+                                  "column": 25,
+                                  "name": "stderr",
+                                  "children": [
+                                    {
+                                      "kind": "Name",
+                                      "line": 124,
+                                      "column": 19,
+                                      "identifier": "result"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "ExpressionStatement",
+              "line": 126,
+              "column": 9,
+              "children": [
+                {
+                  "kind": "CallExpression",
+                  "line": 126,
+                  "column": 14,
+                  "keywords": [
+                  ],
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 126,
+                      "column": 9,
+                      "identifier": "print"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 126,
+                      "column": 15,
+                      "value": "Compiler JAR not found. Run RUN_COMPILER.bat manually."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 129,
+      "column": 1,
+      "name": "sync_generated_output",
+      "parameters": [
+      ],
+      "children": [
+        {
+          "kind": "ExpressionStatement",
+          "line": 130,
+          "column": 5,
+          "children": [
+            {
+              "kind": "CallExpression",
+              "line": 130,
+              "column": 31,
+              "keywords": [
+              ],
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 130,
+                  "column": 5,
+                  "identifier": "persist_products_to_source"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "IfStatement",
+          "line": 131,
+          "column": 5,
+          "children": [
+            {
+              "kind": "IfBranch",
+              "line": 131,
+              "column": 5,
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 131,
+                  "column": 8,
+                  "identifier": "AUTO_REGENERATE"
+                },
+                {
+                  "kind": "ExpressionStatement",
+                  "line": 132,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "CallExpression",
+                      "line": 132,
+                      "column": 33,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 132,
+                          "column": 9,
+                          "identifier": "regenerate_static_output"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 135,
+      "column": 1,
+      "name": "display_products",
+      "parameters": [
+      ],
+      "children": [
+        {
+          "kind": "CallExpression",
+          "line": 134,
+          "column": 11,
+          "keywords": [
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 134,
+              "column": 5,
+              "name": "route",
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 134,
+                  "column": 2,
+                  "identifier": "app"
+                }
+              ]
+            },
+            {
+              "kind": "Literal",
+              "line": 134,
+              "column": 12,
+              "value": "/"
+            }
+          ]
+        },
+        {
+          "kind": "ReturnStatement",
+          "line": 136,
+          "column": 5,
+          "children": [
+            {
+              "kind": "CallExpression",
+              "line": 136,
+              "column": 27,
+              "keywords": [
+                "products",
+                "asset_prefix",
+                "add_url",
+                "details_prefix",
+                "edit_prefix",
+                "delete_prefix",
+                "image_prefix"
+              ],
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 136,
+                  "column": 12,
+                  "identifier": "render_template"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 137,
+                  "column": 9,
+                  "value": "index.jinja"
+                },
+                {
+                  "kind": "Name",
+                  "line": 138,
+                  "column": 18,
+                  "identifier": "products"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 139,
+                  "column": 22,
+                  "value": "/static/"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 140,
+                  "column": 17,
+                  "value": "/add"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 141,
+                  "column": 24,
+                  "value": "/product/"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 142,
+                  "column": 21,
+                  "value": "/edit/"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 143,
+                  "column": 23,
+                  "value": "/delete/"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 144,
+                  "column": 22,
+                  "value": "/static/uploads/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 148,
+      "column": 1,
+      "name": "add_product",
+      "parameters": [
+      ],
+      "children": [
+        {
+          "kind": "CallExpression",
+          "line": 147,
+          "column": 11,
+          "keywords": [
+            "methods"
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 147,
+              "column": 5,
+              "name": "route",
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 147,
+                  "column": 2,
+                  "identifier": "app"
+                }
+              ]
+            },
+            {
+              "kind": "Literal",
+              "line": 147,
+              "column": 12,
+              "value": "/add"
+            },
+            {
+              "kind": "ListLiteral",
+              "line": 147,
+              "column": 28,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 147,
+                  "column": 29,
+                  "value": "GET"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 147,
+                  "column": 36,
+                  "value": "POST"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "IfStatement",
+          "line": 149,
+          "column": 5,
+          "children": [
+            {
+              "kind": "IfBranch",
+              "line": 149,
+              "column": 5,
+              "children": [
+                {
+                  "kind": "BinaryExpression",
+                  "line": 149,
+                  "column": 23,
+                  "operator": "==",
+                  "children": [
+                    {
+                      "kind": "AttributeAccess",
+                      "line": 149,
+                      "column": 15,
+                      "name": "method",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 149,
+                          "column": 8,
+                          "identifier": "request"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 149,
+                      "column": 26,
+                      "value": "POST"
+                    }
+                  ]
+                },
+                {
+                  "kind": "Assignment",
+                  "line": 150,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 150,
+                      "column": 9,
+                      "identifier": "name"
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 150,
+                      "column": 50,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 150,
+                          "column": 44,
+                          "name": "strip",
+                          "children": [
+                            {
+                              "kind": "CallExpression",
+                              "line": 150,
+                              "column": 32,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "AttributeAccess",
+                                  "line": 150,
+                                  "column": 28,
+                                  "name": "get",
+                                  "children": [
+                                    {
+                                      "kind": "AttributeAccess",
+                                      "line": 150,
+                                      "column": 23,
+                                      "name": "form",
+                                      "children": [
+                                        {
+                                          "kind": "Name",
+                                          "line": 150,
+                                          "column": 16,
+                                          "identifier": "request"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 150,
+                                  "column": 33,
+                                  "value": "name"
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 150,
+                                  "column": 41,
+                                  "value": ""
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Assignment",
+                  "line": 151,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 151,
+                      "column": 9,
+                      "identifier": "price"
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 151,
+                      "column": 53,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 151,
+                          "column": 47,
+                          "name": "strip",
+                          "children": [
+                            {
+                              "kind": "CallExpression",
+                              "line": 151,
+                              "column": 33,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "AttributeAccess",
+                                  "line": 151,
+                                  "column": 29,
+                                  "name": "get",
+                                  "children": [
+                                    {
+                                      "kind": "AttributeAccess",
+                                      "line": 151,
+                                      "column": 24,
+                                      "name": "form",
+                                      "children": [
+                                        {
+                                          "kind": "Name",
+                                          "line": 151,
+                                          "column": 17,
+                                          "identifier": "request"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 151,
+                                  "column": 34,
+                                  "value": "price"
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 151,
+                                  "column": 43,
+                                  "value": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Assignment",
+                  "line": 152,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 152,
+                      "column": 9,
+                      "identifier": "description"
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 152,
+                      "column": 64,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 152,
+                          "column": 58,
+                          "name": "strip",
+                          "children": [
+                            {
+                              "kind": "CallExpression",
+                              "line": 152,
+                              "column": 39,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "AttributeAccess",
+                                  "line": 152,
+                                  "column": 35,
+                                  "name": "get",
+                                  "children": [
+                                    {
+                                      "kind": "AttributeAccess",
+                                      "line": 152,
+                                      "column": 30,
+                                      "name": "form",
+                                      "children": [
+                                        {
+                                          "kind": "Name",
+                                          "line": 152,
+                                          "column": 23,
+                                          "identifier": "request"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 152,
+                                  "column": 40,
+                                  "value": "description"
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 152,
+                                  "column": 55,
+                                  "value": ""
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Assignment",
+                  "line": 153,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 153,
+                      "column": 9,
+                      "identifier": "image_file"
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 153,
+                      "column": 39,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 153,
+                          "column": 35,
+                          "name": "get",
+                          "children": [
+                            {
+                              "kind": "AttributeAccess",
+                              "line": 153,
+                              "column": 29,
+                              "name": "files",
+                              "children": [
+                                {
+                                  "kind": "Name",
+                                  "line": 153,
+                                  "column": 22,
+                                  "identifier": "request"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 153,
+                          "column": 40,
+                          "value": "image"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Assignment",
+                  "line": 154,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 154,
+                      "column": 9,
+                      "identifier": "image_filename"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 154,
+                      "column": 26,
+                      "value": null
+                    }
+                  ]
+                },
+                {
+                  "kind": "IfStatement",
+                  "line": 156,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "IfBranch",
+                      "line": 156,
+                      "column": 9,
+                      "children": [
+                        {
+                          "kind": "BinaryExpression",
+                          "line": 156,
+                          "column": 23,
+                          "operator": "and",
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 156,
+                              "column": 12,
+                              "identifier": "image_file"
+                            },
+                            {
+                              "kind": "AttributeAccess",
+                              "line": 156,
+                              "column": 37,
+                              "name": "filename",
+                              "children": [
+                                {
+                                  "kind": "Name",
+                                  "line": 156,
+                                  "column": 27,
+                                  "identifier": "image_file"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "Assignment",
+                          "line": 157,
+                          "column": 13,
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 157,
+                              "column": 13,
+                              "identifier": "image_filename"
+                            },
+                            {
+                              "kind": "CallExpression",
+                              "line": 157,
+                              "column": 45,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "Name",
+                                  "line": 157,
+                                  "column": 30,
+                                  "identifier": "secure_filename"
+                                },
+                                {
+                                  "kind": "AttributeAccess",
+                                  "line": 157,
+                                  "column": 56,
+                                  "name": "filename",
+                                  "children": [
+                                    {
+                                      "kind": "Name",
+                                      "line": 157,
+                                      "column": 46,
+                                      "identifier": "image_file"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "Assignment",
+                          "line": 158,
+                          "column": 13,
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 158,
+                              "column": 13,
+                              "identifier": "image_path"
+                            },
+                            {
+                              "kind": "CallExpression",
+                              "line": 158,
+                              "column": 38,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "AttributeAccess",
+                                  "line": 158,
+                                  "column": 33,
+                                  "name": "join",
+                                  "children": [
+                                    {
+                                      "kind": "AttributeAccess",
+                                      "line": 158,
+                                      "column": 28,
+                                      "name": "path",
+                                      "children": [
+                                        {
+                                          "kind": "Name",
+                                          "line": 158,
+                                          "column": 26,
+                                          "identifier": "os"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "Subscript",
+                                  "line": 158,
+                                  "column": 49,
+                                  "children": [
+                                    {
+                                      "kind": "AttributeAccess",
+                                      "line": 158,
+                                      "column": 42,
+                                      "name": "config",
+                                      "children": [
+                                        {
+                                          "kind": "Name",
+                                          "line": 158,
+                                          "column": 39,
+                                          "identifier": "app"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "Literal",
+                                      "line": 158,
+                                      "column": 50,
+                                      "value": "UPLOAD_FOLDER"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "Name",
+                                  "line": 158,
+                                  "column": 68,
+                                  "identifier": "image_filename"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "ExpressionStatement",
+                          "line": 159,
+                          "column": 13,
+                          "children": [
+                            {
+                              "kind": "CallExpression",
+                              "line": 159,
+                              "column": 28,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "AttributeAccess",
+                                  "line": 159,
+                                  "column": 23,
+                                  "name": "save",
+                                  "children": [
+                                    {
+                                      "kind": "Name",
+                                      "line": 159,
+                                      "column": 13,
+                                      "identifier": "image_file"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "Name",
+                                  "line": 159,
+                                  "column": 29,
+                                  "identifier": "image_path"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Assignment",
+                  "line": 161,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 161,
+                      "column": 9,
+                      "identifier": "product"
+                    },
+                    {
+                      "kind": "DictLiteral",
+                      "line": 161,
+                      "column": 19,
+                      "entryCount": 4,
+                      "children": [
+                        {
+                          "kind": "Literal",
+                          "line": 162,
+                          "column": 13,
+                          "value": "name"
+                        },
+                        {
+                          "kind": "Name",
+                          "line": 162,
+                          "column": 21,
+                          "identifier": "name"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 163,
+                          "column": 13,
+                          "value": "price"
+                        },
+                        {
+                          "kind": "Name",
+                          "line": 163,
+                          "column": 22,
+                          "identifier": "price"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 164,
+                          "column": 13,
+                          "value": "description"
+                        },
+                        {
+                          "kind": "Name",
+                          "line": 164,
+                          "column": 28,
+                          "identifier": "description"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 165,
+                          "column": 13,
+                          "value": "image"
+                        },
+                        {
+                          "kind": "Name",
+                          "line": 165,
+                          "column": 22,
+                          "identifier": "image_filename"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "ExpressionStatement",
+                  "line": 167,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "CallExpression",
+                      "line": 167,
+                      "column": 24,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 167,
+                          "column": 17,
+                          "name": "append",
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 167,
+                              "column": 9,
+                              "identifier": "products"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "Name",
+                          "line": 167,
+                          "column": 25,
+                          "identifier": "product"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "ExpressionStatement",
+                  "line": 168,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "CallExpression",
+                      "line": 168,
+                      "column": 30,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 168,
+                          "column": 9,
+                          "identifier": "sync_generated_output"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "ReturnStatement",
+                  "line": 169,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "CallExpression",
+                      "line": 169,
+                      "column": 24,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 169,
+                          "column": 16,
+                          "identifier": "redirect"
+                        },
+                        {
+                          "kind": "CallExpression",
+                          "line": 169,
+                          "column": 32,
+                          "keywords": [
+                          ],
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 169,
+                              "column": 25,
+                              "identifier": "url_for"
+                            },
+                            {
+                              "kind": "Literal",
+                              "line": 169,
+                              "column": 33,
+                              "value": "display_products"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "ReturnStatement",
+          "line": 171,
+          "column": 5,
+          "children": [
+            {
+              "kind": "CallExpression",
+              "line": 171,
+              "column": 27,
+              "keywords": [
+                "asset_prefix",
+                "back_url",
+                "form_action"
+              ],
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 171,
+                  "column": 12,
+                  "identifier": "render_template"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 172,
+                  "column": 9,
+                  "value": "add_product.jinja"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 173,
+                  "column": 22,
+                  "value": "/static/"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 174,
+                  "column": 18,
+                  "value": "/"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 175,
+                  "column": 21,
+                  "value": "/add"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 179,
+      "column": 1,
+      "name": "edit_product",
+      "parameters": [
+        "index"
+      ],
+      "children": [
+        {
+          "kind": "CallExpression",
+          "line": 178,
+          "column": 11,
+          "keywords": [
+            "methods"
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 178,
+              "column": 5,
+              "name": "route",
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 178,
+                  "column": 2,
+                  "identifier": "app"
+                }
+              ]
+            },
+            {
+              "kind": "Literal",
+              "line": 178,
+              "column": 12,
+              "value": "/edit/<int:index>"
+            },
+            {
+              "kind": "ListLiteral",
+              "line": 178,
+              "column": 41,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 178,
+                  "column": 42,
+                  "value": "GET"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 178,
+                  "column": 49,
+                  "value": "POST"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "IfStatement",
+          "line": 180,
+          "column": 5,
+          "children": [
+            {
+              "kind": "IfBranch",
+              "line": 180,
+              "column": 5,
+              "children": [
+                {
+                  "kind": "BinaryExpression",
+                  "line": 180,
+                  "column": 18,
+                  "operator": "or",
+                  "children": [
+                    {
+                      "kind": "BinaryExpression",
+                      "line": 180,
+                      "column": 14,
+                      "operator": "<",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 180,
+                          "column": 8,
+                          "identifier": "index"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 180,
+                          "column": 16,
+                          "value": 0.0
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "BinaryExpression",
+                      "line": 180,
+                      "column": 27,
+                      "operator": ">=",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 180,
+                          "column": 21,
+                          "identifier": "index"
+                        },
+                        {
+                          "kind": "CallExpression",
+                          "line": 180,
+                          "column": 33,
+                          "keywords": [
+                          ],
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 180,
+                              "column": 30,
+                              "identifier": "len"
+                            },
+                            {
+                              "kind": "Name",
+                              "line": 180,
+                              "column": 34,
+                              "identifier": "products"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "ReturnStatement",
+                  "line": 181,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "TupleLiteral",
+                      "line": 181,
+                      "column": 16,
+                      "children": [
+                        {
+                          "kind": "Literal",
+                          "line": 181,
+                          "column": 17,
+                          "value": "Product not found"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 181,
+                          "column": 38,
+                          "value": 404.0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "IfStatement",
+          "line": 183,
+          "column": 5,
+          "children": [
+            {
+              "kind": "IfBranch",
+              "line": 183,
+              "column": 5,
+              "children": [
+                {
+                  "kind": "BinaryExpression",
+                  "line": 183,
+                  "column": 23,
+                  "operator": "==",
+                  "children": [
+                    {
+                      "kind": "AttributeAccess",
+                      "line": 183,
+                      "column": 15,
+                      "name": "method",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 183,
+                          "column": 8,
+                          "identifier": "request"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 183,
+                      "column": 26,
+                      "value": "POST"
+                    }
+                  ]
+                },
+                {
+                  "kind": "Assignment",
+                  "line": 184,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "Subscript",
+                      "line": 184,
+                      "column": 24,
+                      "children": [
+                        {
+                          "kind": "Subscript",
+                          "line": 184,
+                          "column": 17,
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 184,
+                              "column": 9,
+                              "identifier": "products"
+                            },
+                            {
+                              "kind": "Name",
+                              "line": 184,
+                              "column": 18,
+                              "identifier": "index"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 184,
+                          "column": 25,
+                          "value": "name"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 184,
+                      "column": 69,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 184,
+                          "column": 63,
+                          "name": "strip",
+                          "children": [
+                            {
+                              "kind": "CallExpression",
+                              "line": 184,
+                              "column": 51,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "AttributeAccess",
+                                  "line": 184,
+                                  "column": 47,
+                                  "name": "get",
+                                  "children": [
+                                    {
+                                      "kind": "AttributeAccess",
+                                      "line": 184,
+                                      "column": 42,
+                                      "name": "form",
+                                      "children": [
+                                        {
+                                          "kind": "Name",
+                                          "line": 184,
+                                          "column": 35,
+                                          "identifier": "request"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 184,
+                                  "column": 52,
+                                  "value": "name"
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 184,
+                                  "column": 60,
+                                  "value": ""
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Assignment",
+                  "line": 185,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "Subscript",
+                      "line": 185,
+                      "column": 24,
+                      "children": [
+                        {
+                          "kind": "Subscript",
+                          "line": 185,
+                          "column": 17,
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 185,
+                              "column": 9,
+                              "identifier": "products"
+                            },
+                            {
+                              "kind": "Name",
+                              "line": 185,
+                              "column": 18,
+                              "identifier": "index"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 185,
+                          "column": 25,
+                          "value": "price"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 185,
+                      "column": 72,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 185,
+                          "column": 66,
+                          "name": "strip",
+                          "children": [
+                            {
+                              "kind": "CallExpression",
+                              "line": 185,
+                              "column": 52,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "AttributeAccess",
+                                  "line": 185,
+                                  "column": 48,
+                                  "name": "get",
+                                  "children": [
+                                    {
+                                      "kind": "AttributeAccess",
+                                      "line": 185,
+                                      "column": 43,
+                                      "name": "form",
+                                      "children": [
+                                        {
+                                          "kind": "Name",
+                                          "line": 185,
+                                          "column": 36,
+                                          "identifier": "request"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 185,
+                                  "column": 53,
+                                  "value": "price"
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 185,
+                                  "column": 62,
+                                  "value": "0"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Assignment",
+                  "line": 186,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "Subscript",
+                      "line": 186,
+                      "column": 24,
+                      "children": [
+                        {
+                          "kind": "Subscript",
+                          "line": 186,
+                          "column": 17,
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 186,
+                              "column": 9,
+                              "identifier": "products"
+                            },
+                            {
+                              "kind": "Name",
+                              "line": 186,
+                              "column": 18,
+                              "identifier": "index"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 186,
+                          "column": 25,
+                          "value": "description"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 186,
+                      "column": 83,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 186,
+                          "column": 77,
+                          "name": "strip",
+                          "children": [
+                            {
+                              "kind": "CallExpression",
+                              "line": 186,
+                              "column": 58,
+                              "keywords": [
+                              ],
+                              "children": [
+                                {
+                                  "kind": "AttributeAccess",
+                                  "line": 186,
+                                  "column": 54,
+                                  "name": "get",
+                                  "children": [
+                                    {
+                                      "kind": "AttributeAccess",
+                                      "line": 186,
+                                      "column": 49,
+                                      "name": "form",
+                                      "children": [
+                                        {
+                                          "kind": "Name",
+                                          "line": 186,
+                                          "column": 42,
+                                          "identifier": "request"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 186,
+                                  "column": 59,
+                                  "value": "description"
+                                },
+                                {
+                                  "kind": "Literal",
+                                  "line": 186,
+                                  "column": 74,
+                                  "value": ""
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "ExpressionStatement",
+                  "line": 187,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "CallExpression",
+                      "line": 187,
+                      "column": 30,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 187,
+                          "column": 9,
+                          "identifier": "sync_generated_output"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "ReturnStatement",
+                  "line": 188,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "CallExpression",
+                      "line": 188,
+                      "column": 24,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 188,
+                          "column": 16,
+                          "identifier": "redirect"
+                        },
+                        {
+                          "kind": "CallExpression",
+                          "line": 188,
+                          "column": 32,
+                          "keywords": [
+                            "index"
+                          ],
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 188,
+                              "column": 25,
+                              "identifier": "url_for"
+                            },
+                            {
+                              "kind": "Literal",
+                              "line": 188,
+                              "column": 33,
+                              "value": "product_details"
+                            },
+                            {
+                              "kind": "Name",
+                              "line": 188,
+                              "column": 58,
+                              "identifier": "index"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "ReturnStatement",
+          "line": 190,
+          "column": 5,
+          "children": [
+            {
+              "kind": "CallExpression",
+              "line": 190,
+              "column": 27,
+              "keywords": [
+                "product",
+                "index",
+                "asset_prefix",
+                "back_url",
+                "form_action"
+              ],
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 190,
+                  "column": 12,
+                  "identifier": "render_template"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 191,
+                  "column": 9,
+                  "value": "edit_product.jinja"
+                },
+                {
+                  "kind": "Subscript",
+                  "line": 192,
+                  "column": 25,
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 192,
+                      "column": 17,
+                      "identifier": "products"
+                    },
+                    {
+                      "kind": "Name",
+                      "line": 192,
+                      "column": 26,
+                      "identifier": "index"
+                    }
+                  ]
+                },
+                {
+                  "kind": "Name",
+                  "line": 193,
+                  "column": 15,
+                  "identifier": "index"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 194,
+                  "column": 22,
+                  "value": "/static/"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 195,
+                  "column": 18,
+                  "value": "/"
+                },
+                {
+                  "kind": "BinaryExpression",
+                  "line": 196,
+                  "column": 30,
+                  "operator": "+",
+                  "children": [
+                    {
+                      "kind": "Literal",
+                      "line": 196,
+                      "column": 21,
+                      "value": "/edit/"
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 196,
+                      "column": 35,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 196,
+                          "column": 32,
+                          "identifier": "str"
+                        },
+                        {
+                          "kind": "Name",
+                          "line": 196,
+                          "column": 36,
+                          "identifier": "index"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 200,
+      "column": 1,
+      "name": "product_details",
+      "parameters": [
+        "index"
+      ],
+      "children": [
+        {
+          "kind": "CallExpression",
+          "line": 199,
+          "column": 11,
+          "keywords": [
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 199,
+              "column": 5,
+              "name": "route",
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 199,
+                  "column": 2,
+                  "identifier": "app"
+                }
+              ]
+            },
+            {
+              "kind": "Literal",
+              "line": 199,
+              "column": 12,
+              "value": "/product/<int:index>"
+            }
+          ]
+        },
+        {
+          "kind": "IfStatement",
+          "line": 201,
+          "column": 5,
+          "children": [
+            {
+              "kind": "IfBranch",
+              "line": 201,
+              "column": 5,
+              "children": [
+                {
+                  "kind": "BinaryExpression",
+                  "line": 201,
+                  "column": 18,
+                  "operator": "or",
+                  "children": [
+                    {
+                      "kind": "BinaryExpression",
+                      "line": 201,
+                      "column": 14,
+                      "operator": "<",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 201,
+                          "column": 8,
+                          "identifier": "index"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 201,
+                          "column": 16,
+                          "value": 0.0
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "BinaryExpression",
+                      "line": 201,
+                      "column": 27,
+                      "operator": ">=",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 201,
+                          "column": 21,
+                          "identifier": "index"
+                        },
+                        {
+                          "kind": "CallExpression",
+                          "line": 201,
+                          "column": 33,
+                          "keywords": [
+                          ],
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 201,
+                              "column": 30,
+                              "identifier": "len"
+                            },
+                            {
+                              "kind": "Name",
+                              "line": 201,
+                              "column": 34,
+                              "identifier": "products"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "ReturnStatement",
+                  "line": 202,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "TupleLiteral",
+                      "line": 202,
+                      "column": 16,
+                      "children": [
+                        {
+                          "kind": "Literal",
+                          "line": 202,
+                          "column": 17,
+                          "value": "Product not found"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 202,
+                          "column": 38,
+                          "value": 404.0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "ReturnStatement",
+          "line": 204,
+          "column": 5,
+          "children": [
+            {
+              "kind": "CallExpression",
+              "line": 204,
+              "column": 27,
+              "keywords": [
+                "product",
+                "index",
+                "asset_prefix",
+                "back_url",
+                "edit_url",
+                "delete_action",
+                "image_prefix"
+              ],
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 204,
+                  "column": 12,
+                  "identifier": "render_template"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 205,
+                  "column": 9,
+                  "value": "product_details.jinja"
+                },
+                {
+                  "kind": "Subscript",
+                  "line": 206,
+                  "column": 25,
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 206,
+                      "column": 17,
+                      "identifier": "products"
+                    },
+                    {
+                      "kind": "Name",
+                      "line": 206,
+                      "column": 26,
+                      "identifier": "index"
+                    }
+                  ]
+                },
+                {
+                  "kind": "Name",
+                  "line": 207,
+                  "column": 15,
+                  "identifier": "index"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 208,
+                  "column": 22,
+                  "value": "/static/"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 209,
+                  "column": 18,
+                  "value": "/"
+                },
+                {
+                  "kind": "BinaryExpression",
+                  "line": 210,
+                  "column": 27,
+                  "operator": "+",
+                  "children": [
+                    {
+                      "kind": "Literal",
+                      "line": 210,
+                      "column": 18,
+                      "value": "/edit/"
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 210,
+                      "column": 32,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 210,
+                          "column": 29,
+                          "identifier": "str"
+                        },
+                        {
+                          "kind": "Name",
+                          "line": 210,
+                          "column": 33,
+                          "identifier": "index"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "BinaryExpression",
+                  "line": 211,
+                  "column": 34,
+                  "operator": "+",
+                  "children": [
+                    {
+                      "kind": "Literal",
+                      "line": 211,
+                      "column": 23,
+                      "value": "/delete/"
+                    },
+                    {
+                      "kind": "CallExpression",
+                      "line": 211,
+                      "column": 39,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 211,
+                          "column": 36,
+                          "identifier": "str"
+                        },
+                        {
+                          "kind": "Name",
+                          "line": 211,
+                          "column": 40,
+                          "identifier": "index"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "Literal",
+                  "line": 212,
+                  "column": 22,
+                  "value": "/static/uploads/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 216,
+      "column": 1,
+      "name": "delete_product",
+      "parameters": [
+        "index"
+      ],
+      "children": [
+        {
+          "kind": "CallExpression",
+          "line": 215,
+          "column": 11,
+          "keywords": [
+            "methods"
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 215,
+              "column": 5,
+              "name": "route",
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 215,
+                  "column": 2,
+                  "identifier": "app"
+                }
+              ]
+            },
+            {
+              "kind": "Literal",
+              "line": 215,
+              "column": 12,
+              "value": "/delete/<int:index>"
+            },
+            {
+              "kind": "ListLiteral",
+              "line": 215,
+              "column": 43,
+              "children": [
+                {
+                  "kind": "Literal",
+                  "line": 215,
+                  "column": 44,
+                  "value": "POST"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "IfStatement",
+          "line": 217,
+          "column": 5,
+          "children": [
+            {
+              "kind": "IfBranch",
+              "line": 217,
+              "column": 5,
+              "children": [
+                {
+                  "kind": "BinaryExpression",
+                  "line": 217,
+                  "column": 19,
+                  "operator": "and",
+                  "children": [
+                    {
+                      "kind": "BinaryExpression",
+                      "line": 217,
+                      "column": 14,
+                      "operator": ">=",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 217,
+                          "column": 8,
+                          "identifier": "index"
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 217,
+                          "column": 17,
+                          "value": 0.0
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "BinaryExpression",
+                      "line": 217,
+                      "column": 29,
+                      "operator": "<",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 217,
+                          "column": 23,
+                          "identifier": "index"
+                        },
+                        {
+                          "kind": "CallExpression",
+                          "line": 217,
+                          "column": 34,
+                          "keywords": [
+                          ],
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 217,
+                              "column": 31,
+                              "identifier": "len"
+                            },
+                            {
+                              "kind": "Name",
+                              "line": 217,
+                              "column": 35,
+                              "identifier": "products"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "ExpressionStatement",
+                  "line": 218,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "CallExpression",
+                      "line": 218,
+                      "column": 21,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 218,
+                          "column": 17,
+                          "name": "pop",
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 218,
+                              "column": 9,
+                              "identifier": "products"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "Name",
+                          "line": 218,
+                          "column": 22,
+                          "identifier": "index"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "ExpressionStatement",
+                  "line": 219,
+                  "column": 9,
+                  "children": [
+                    {
+                      "kind": "CallExpression",
+                      "line": 219,
+                      "column": 30,
+                      "keywords": [
+                      ],
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 219,
+                          "column": 9,
+                          "identifier": "sync_generated_output"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "ReturnStatement",
+          "line": 220,
+          "column": 5,
+          "children": [
+            {
+              "kind": "CallExpression",
+              "line": 220,
+              "column": 20,
+              "keywords": [
+              ],
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 220,
+                  "column": 12,
+                  "identifier": "redirect"
+                },
+                {
+                  "kind": "CallExpression",
+                  "line": 220,
+                  "column": 28,
+                  "keywords": [
+                  ],
+                  "children": [
+                    {
+                      "kind": "Name",
+                      "line": 220,
+                      "column": 21,
+                      "identifier": "url_for"
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 220,
+                      "column": 29,
+                      "value": "display_products"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "IfStatement",
+      "line": 222,
+      "column": 1,
+      "children": [
+        {
+          "kind": "IfBranch",
+          "line": 222,
+          "column": 1,
+          "children": [
+            {
+              "kind": "BinaryExpression",
+              "line": 222,
+              "column": 13,
+              "operator": "==",
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 222,
+                  "column": 4,
+                  "identifier": "__name__"
+                },
+                {
+                  "kind": "Literal",
+                  "line": 222,
+                  "column": 16,
+                  "value": "__main__"
+                }
+              ]
+            },
+            {
+              "kind": "ExpressionStatement",
+              "line": 223,
+              "column": 5,
+              "children": [
+                {
+                  "kind": "CallExpression",
+                  "line": 223,
+                  "column": 16,
+                  "keywords": [
+                    "exist_ok"
+                  ],
+                  "children": [
+                    {
+                      "kind": "AttributeAccess",
+                      "line": 223,
+                      "column": 7,
+                      "name": "makedirs",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 223,
+                          "column": 5,
+                          "identifier": "os"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "Subscript",
+                      "line": 223,
+                      "column": 27,
+                      "children": [
+                        {
+                          "kind": "AttributeAccess",
+                          "line": 223,
+                          "column": 20,
+                          "name": "config",
+                          "children": [
+                            {
+                              "kind": "Name",
+                              "line": 223,
+                              "column": 17,
+                              "identifier": "app"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "Literal",
+                          "line": 223,
+                          "column": 28,
+                          "value": "UPLOAD_FOLDER"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 223,
+                      "column": 55,
+                      "value": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "ExpressionStatement",
+              "line": 224,
+              "column": 5,
+              "children": [
+                {
+                  "kind": "CallExpression",
+                  "line": 224,
+                  "column": 12,
+                  "keywords": [
+                    "debug",
+                    "use_reloader"
+                  ],
+                  "children": [
+                    {
+                      "kind": "AttributeAccess",
+                      "line": 224,
+                      "column": 8,
+                      "name": "run",
+                      "children": [
+                        {
+                          "kind": "Name",
+                          "line": 224,
+                          "column": 5,
+                          "identifier": "app"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 224,
+                      "column": 19,
+                      "value": true
+                    },
+                    {
+                      "kind": "Literal",
+                      "line": 224,
+                      "column": 38,
+                      "value": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

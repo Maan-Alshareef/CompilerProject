@@ -1,0 +1,29 @@
+SEMANTIC ANALYSIS REPORT
+========================
+
+A) PRODUCTION APPLICATION
+Errors: 0
+Warnings: 0
+Status: PASS - no semantic issues were found in the real application inputs.
+
+B) ERROR-HANDLING DEMONSTRATION
+Detected errors: 13
+Detected warnings: 3
+ERROR [PY_MISSING_IMPORT] compiler_samples/invalid_python.py:2:1 - Imported module 'missing_module' cannot be resolved by the project compiler.
+ERROR [PY_INDEX_OUT_OF_RANGE] compiler_samples/invalid_python.py:6:19 - Index 55 is outside list bounds 0..1.
+ERROR [PY_DUPLICATE_DICT_KEY] compiler_samples/invalid_python.py:7:30 - Duplicate dictionary key 'theme'.
+ERROR [PY_DUPLICATE_DICT_KEY] compiler_samples/invalid_python.py:13:5 - Duplicate dictionary key 'theme'.
+ERROR [PY_DUPLICATE_DICT_KEY] compiler_samples/invalid_python.py:14:5 - Duplicate dictionary key 'language'.
+ERROR [PY_UNDEFINED_NAME] compiler_samples/invalid_python.py:20:12 - Name 'unknown_total' is not defined.
+ERROR [PY_DUPLICATE_ROUTE] compiler_samples/invalid_python.py:26:11 - Flask route '/duplicate' is declared more than once (function 'second_route').
+ERROR [JINJA_UNDEFINED_VARIABLE] compiler_samples/invalid_template.jinja:4:4 - Variable 'missing_products' is not provided by the Python context.
+ERROR [JINJA_NOT_ITERABLE] compiler_samples/invalid_template.jinja:4:4 - Expression 'missing_products' is not a list or map and cannot be used in a for loop.
+ERROR [JINJA_UNDEFINED_VARIABLE] compiler_samples/invalid_template.jinja:7:4 - Variable 'undefined_value' is not provided by the Python context.
+WARNING [JINJA_SHADOWED_VARIABLE] compiler_samples/invalid_template.jinja:8:4 - Loop variable 'product' shadows an existing name.
+ERROR [JINJA_UNKNOWN_ATTRIBUTE] compiler_samples/invalid_template.jinja:9:8 - Object 'product' has no attribute/key 'missing_field'.
+ERROR [JINJA_NOT_ITERABLE] compiler_samples/invalid_template.jinja:11:4 - Expression 'product.name' is not a list or map and cannot be used in a for loop.
+WARNING [HTML_IMG_MISSING_ALT] compiler_samples/invalid_page.html:9:10 - Image element should contain an alt attribute.
+ERROR [HTML_DUPLICATE_ID] compiler_samples/invalid_page.html:11:6 - HTML id 'duplicate-card' is duplicated.
+WARNING [CSS_DUPLICATE_PROPERTY] compiler_samples/invalid_style.css:4:5 - Property 'color' is repeated in selector '.sample-card'.
+
+Implemented semantic checks include undefined names, missing imports, out-of-range indexes, missing dictionary keys, duplicate dictionary keys, duplicate Flask routes, undefined Jinja variables, invalid Jinja attributes, non-iterable for expressions, duplicate HTML ids and duplicate CSS properties.

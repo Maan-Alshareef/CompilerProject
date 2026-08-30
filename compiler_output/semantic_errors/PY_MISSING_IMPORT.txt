@@ -1,0 +1,1 @@
+ERROR [PY_MISSING_IMPORT] compiler_samples/invalid_python.py:2:1 - Imported module 'missing_module' cannot be resolved by the project compiler.

@@ -1,0 +1,125 @@
+{
+  "kind": "JinjaTemplate",
+  "line": 1,
+  "column": 1,
+  "name": "compiler_samples/invalid_template.jinja",
+  "children": [
+    {
+      "kind": "HtmlText",
+      "line": 1,
+      "column": 1,
+      "text": "<!DOCTYPE html> <html> <body>"
+    },
+    {
+      "kind": "JinjaFor",
+      "line": 4,
+      "column": 4,
+      "variable": "item",
+      "iterable": "missing_products",
+      "children": [
+        {
+          "kind": "HtmlText",
+          "line": 4,
+          "column": 35,
+          "text": "<h2>"
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 5,
+          "column": 9,
+          "expression": "item.name"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 5,
+          "column": 24,
+          "text": "</h2>"
+        }
+      ]
+    },
+    {
+      "kind": "HtmlText",
+      "line": 6,
+      "column": 13,
+      "text": "<p>"
+    },
+    {
+      "kind": "JinjaVariable",
+      "line": 7,
+      "column": 4,
+      "expression": "undefined_value"
+    },
+    {
+      "kind": "HtmlText",
+      "line": 7,
+      "column": 25,
+      "text": "</p>"
+    },
+    {
+      "kind": "JinjaFor",
+      "line": 8,
+      "column": 4,
+      "variable": "product",
+      "iterable": "products",
+      "children": [
+        {
+          "kind": "HtmlText",
+          "line": 8,
+          "column": 30,
+          "text": "<p>"
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 9,
+          "column": 8,
+          "expression": "product.missing_field"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 9,
+          "column": 35,
+          "text": "</p>"
+        }
+      ]
+    },
+    {
+      "kind": "HtmlText",
+      "line": 10,
+      "column": 13,
+      "text": ""
+    },
+    {
+      "kind": "JinjaFor",
+      "line": 11,
+      "column": 4,
+      "variable": "letter",
+      "iterable": "product.name",
+      "children": [
+        {
+          "kind": "HtmlText",
+          "line": 11,
+          "column": 33,
+          "text": "<span>"
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 12,
+          "column": 11,
+          "expression": "letter"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 12,
+          "column": 23,
+          "text": "</span>"
+        }
+      ]
+    },
+    {
+      "kind": "HtmlText",
+      "line": 13,
+      "column": 13,
+      "text": "</body> </html>"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+ERROR [JINJA_UNDEFINED_VARIABLE] compiler_samples/invalid_template.jinja:4:4 - Variable 'missing_products' is not provided by the Python context.
+ERROR [JINJA_UNDEFINED_VARIABLE] compiler_samples/invalid_template.jinja:7:4 - Variable 'undefined_value' is not provided by the Python context.

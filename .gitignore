@@ -1,0 +1,25 @@
+# Local environments and generated class directories
+.venv/
+build/classes/
+build/test-classes/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+# ANTLR tool cache and generated Java sources
+.tools/
+build/generated-src/
+build/antlr-runtime/

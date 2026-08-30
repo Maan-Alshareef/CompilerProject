@@ -1,0 +1,1 @@
+ERROR [PY_UNDEFINED_NAME] compiler_samples/invalid_python.py:20:12 - Name 'unknown_total' is not defined.

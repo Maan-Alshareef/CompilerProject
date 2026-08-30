@@ -1,0 +1,1 @@
+WARNING [HTML_IMG_MISSING_ALT] compiler_samples/invalid_page.html:9:10 - Image element should contain an alt attribute.

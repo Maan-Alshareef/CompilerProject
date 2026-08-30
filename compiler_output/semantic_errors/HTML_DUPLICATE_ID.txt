@@ -1,0 +1,1 @@
+ERROR [HTML_DUPLICATE_ID] compiler_samples/invalid_page.html:11:6 - HTML id 'duplicate-card' is duplicated.

@@ -1,0 +1,158 @@
+{
+  "production": {
+    "warnings": 0,
+    "errors": 0,
+    "issues": [
+    ]
+  },
+  "demonstration": {
+    "warnings": 3,
+    "errors": 13,
+    "issues": [
+      {
+        "severity": "ERROR",
+        "code": "PY_MISSING_IMPORT",
+        "phase": "Python",
+        "file": "compiler_samples/invalid_python.py",
+        "line": 2,
+        "column": 1,
+        "message": "Imported module 'missing_module' cannot be resolved by the project compiler."
+      },
+      {
+        "severity": "ERROR",
+        "code": "PY_INDEX_OUT_OF_RANGE",
+        "phase": "Python",
+        "file": "compiler_samples/invalid_python.py",
+        "line": 6,
+        "column": 19,
+        "message": "Index 55 is outside list bounds 0..1."
+      },
+      {
+        "severity": "ERROR",
+        "code": "PY_DUPLICATE_DICT_KEY",
+        "phase": "Python",
+        "file": "compiler_samples/invalid_python.py",
+        "line": 7,
+        "column": 30,
+        "message": "Duplicate dictionary key 'theme'."
+      },
+      {
+        "severity": "ERROR",
+        "code": "PY_DUPLICATE_DICT_KEY",
+        "phase": "Python",
+        "file": "compiler_samples/invalid_python.py",
+        "line": 13,
+        "column": 5,
+        "message": "Duplicate dictionary key 'theme'."
+      },
+      {
+        "severity": "ERROR",
+        "code": "PY_DUPLICATE_DICT_KEY",
+        "phase": "Python",
+        "file": "compiler_samples/invalid_python.py",
+        "line": 14,
+        "column": 5,
+        "message": "Duplicate dictionary key 'language'."
+      },
+      {
+        "severity": "ERROR",
+        "code": "PY_UNDEFINED_NAME",
+        "phase": "Python",
+        "file": "compiler_samples/invalid_python.py",
+        "line": 20,
+        "column": 12,
+        "message": "Name 'unknown_total' is not defined."
+      },
+      {
+        "severity": "ERROR",
+        "code": "PY_DUPLICATE_ROUTE",
+        "phase": "Python",
+        "file": "compiler_samples/invalid_python.py",
+        "line": 26,
+        "column": 11,
+        "message": "Flask route '/duplicate' is declared more than once (function 'second_route')."
+      },
+      {
+        "severity": "ERROR",
+        "code": "JINJA_UNDEFINED_VARIABLE",
+        "phase": "Jinja",
+        "file": "compiler_samples/invalid_template.jinja",
+        "line": 4,
+        "column": 4,
+        "message": "Variable 'missing_products' is not provided by the Python context."
+      },
+      {
+        "severity": "ERROR",
+        "code": "JINJA_NOT_ITERABLE",
+        "phase": "Jinja",
+        "file": "compiler_samples/invalid_template.jinja",
+        "line": 4,
+        "column": 4,
+        "message": "Expression 'missing_products' is not a list or map and cannot be used in a for loop."
+      },
+      {
+        "severity": "ERROR",
+        "code": "JINJA_UNDEFINED_VARIABLE",
+        "phase": "Jinja",
+        "file": "compiler_samples/invalid_template.jinja",
+        "line": 7,
+        "column": 4,
+        "message": "Variable 'undefined_value' is not provided by the Python context."
+      },
+      {
+        "severity": "WARNING",
+        "code": "JINJA_SHADOWED_VARIABLE",
+        "phase": "Jinja",
+        "file": "compiler_samples/invalid_template.jinja",
+        "line": 8,
+        "column": 4,
+        "message": "Loop variable 'product' shadows an existing name."
+      },
+      {
+        "severity": "ERROR",
+        "code": "JINJA_UNKNOWN_ATTRIBUTE",
+        "phase": "Jinja",
+        "file": "compiler_samples/invalid_template.jinja",
+        "line": 9,
+        "column": 8,
+        "message": "Object 'product' has no attribute/key 'missing_field'."
+      },
+      {
+        "severity": "ERROR",
+        "code": "JINJA_NOT_ITERABLE",
+        "phase": "Jinja",
+        "file": "compiler_samples/invalid_template.jinja",
+        "line": 11,
+        "column": 4,
+        "message": "Expression 'product.name' is not a list or map and cannot be used in a for loop."
+      },
+      {
+        "severity": "WARNING",
+        "code": "HTML_IMG_MISSING_ALT",
+        "phase": "HTML",
+        "file": "compiler_samples/invalid_page.html",
+        "line": 9,
+        "column": 10,
+        "message": "Image element should contain an alt attribute."
+      },
+      {
+        "severity": "ERROR",
+        "code": "HTML_DUPLICATE_ID",
+        "phase": "HTML",
+        "file": "compiler_samples/invalid_page.html",
+        "line": 11,
+        "column": 6,
+        "message": "HTML id 'duplicate-card' is duplicated."
+      },
+      {
+        "severity": "WARNING",
+        "code": "CSS_DUPLICATE_PROPERTY",
+        "phase": "CSS",
+        "file": "compiler_samples/invalid_style.css",
+        "line": 4,
+        "column": 5,
+        "message": "Property 'color' is repeated in selector '.sample-card'."
+      }
+    ]
+  }
+}

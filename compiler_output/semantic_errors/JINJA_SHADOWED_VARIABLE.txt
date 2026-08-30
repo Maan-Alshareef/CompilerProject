@@ -1,0 +1,1 @@
+WARNING [JINJA_SHADOWED_VARIABLE] compiler_samples/invalid_template.jinja:8:4 - Loop variable 'product' shadows an existing name.

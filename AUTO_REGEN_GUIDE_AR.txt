@@ -1,0 +1,30 @@
+شرح المزامنة التلقائية بين Flask و Code Generation
+==================================================
+
+الوضع الافتراضي:
+AUTO_REGENERATE = True داخل flask_app/app.py
+
+عند Add / Edit / Delete:
+1) Flask يعدل قائمة products في الذاكرة.
+2) sync_generated_output() تعمل مباشرة.
+3) persist_products_to_source() تحفظ قائمة products الجديدة داخل القسم المحدد في flask_app/app.py.
+4) regenerate_static_output() تشغل Compiler JAR تلقائيا.
+5) المترجم يعيد: Python Parse -> Python AST -> Semantic Analysis -> Context -> Jinja AST -> HTML.
+6) output/index.html وباقي ملفات output و compiler_output تتحدث تلقائيا.
+
+إثبات عملي:
+1) شغل RUN_GENERATED_APP.bat.
+2) افتح http://127.0.0.1:5000
+3) أضف منتجا جديدا، مثلا Keyboard.
+4) بعد نجاح الإضافة افتح output/index.html مباشرة من القرص.
+5) ابحث عن Keyboard؛ يجب أن يكون موجودا في الملف المولد.
+6) افتح flask_app/app.py وستجد المنتج محفوظا داخل قائمة products.
+
+التوليد اليدوي ما زال متاحا:
+RUN_COMPILER.bat
+
+إذا أردت إيقاف التوليد التلقائي مؤقتا، غيّر:
+AUTO_REGENERATE = True
+إلى:
+AUTO_REGENERATE = False
+وعندها احفظ البيانات من الواجهة ثم شغل RUN_COMPILER.bat يدويا لإعادة التوليد.

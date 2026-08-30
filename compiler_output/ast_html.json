@@ -1,0 +1,3081 @@
+{
+  "pages": [
+    {
+      "kind": "HtmlDocument",
+      "line": 1,
+      "column": 1,
+      "name": "index.html",
+      "children": [
+        {
+          "kind": "HtmlDoctype",
+          "line": 1,
+          "column": 1,
+          "value": "<!DOCTYPE html>"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 1,
+          "column": 16,
+          "text": ""
+        },
+        {
+          "kind": "HtmlElement",
+          "line": 2,
+          "column": 2,
+          "selfClosing": false,
+          "attributes": {
+            "lang": "en"
+          },
+          "tag": "html",
+          "children": [
+            {
+              "kind": "HtmlText",
+              "line": 2,
+              "column": 17,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 3,
+              "column": 2,
+              "selfClosing": false,
+              "attributes": {
+              },
+              "tag": "head",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 3,
+                  "column": 7,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 4,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "charset": "UTF-8"
+                  },
+                  "tag": "meta"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 4,
+                  "column": 27,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 5,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "content": "width=device-width, initial-scale=1.0",
+                    "name": "viewport"
+                  },
+                  "tag": "meta"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 5,
+                  "column": 75,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 6,
+                  "column": 6,
+                  "selfClosing": false,
+                  "attributes": {
+                  },
+                  "tag": "title",
+                  "children": [
+                    {
+                      "kind": "HtmlText",
+                      "line": 6,
+                      "column": 12,
+                      "text": "Product Compiler"
+                    }
+                  ]
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 6,
+                  "column": 36,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 7,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "rel": "stylesheet",
+                    "href": "style.css"
+                  },
+                  "tag": "link"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 7,
+                  "column": 45,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 8,
+                  "column": 6,
+                  "selfClosing": false,
+                  "attributes": {
+                    "src": "script.js",
+                    "defer": ""
+                  },
+                  "tag": "script"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 8,
+                  "column": 44,
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 9,
+              "column": 8,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 10,
+              "column": 2,
+              "selfClosing": false,
+              "attributes": {
+              },
+              "tag": "body",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 10,
+                  "column": 7,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 11,
+                  "column": 2,
+                  "selfClosing": false,
+                  "attributes": {
+                    "class": "page-shell"
+                  },
+                  "tag": "main",
+                  "children": [
+                    {
+                      "kind": "HtmlText",
+                      "line": 11,
+                      "column": 26,
+                      "text": ""
+                    },
+                    {
+                      "kind": "HtmlElement",
+                      "line": 12,
+                      "column": 6,
+                      "selfClosing": false,
+                      "attributes": {
+                        "class": "topbar"
+                      },
+                      "tag": "header",
+                      "children": [
+                        {
+                          "kind": "HtmlText",
+                          "line": 12,
+                          "column": 28,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 13,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                          },
+                          "tag": "div",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 13,
+                              "column": 14,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 14,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "class": "eyebrow"
+                              },
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 14,
+                                  "column": 32,
+                                  "text": "Compiler 2 - Code Generation"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 14,
+                              "column": 64,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 15,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                              },
+                              "tag": "h1",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 15,
+                                  "column": 17,
+                                  "text": "Products"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 15,
+                              "column": 30,
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 16,
+                          "column": 15,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 17,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "button",
+                            "href": "add_product.html"
+                          },
+                          "tag": "a",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 17,
+                              "column": 51,
+                              "text": "Add Product"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 17,
+                          "column": 66,
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 18,
+                      "column": 14,
+                      "text": ""
+                    },
+                    {
+                      "kind": "HtmlElement",
+                      "line": 21,
+                      "column": 6,
+                      "selfClosing": false,
+                      "attributes": {
+                        "aria-label": "Product list",
+                        "class": "grid"
+                      },
+                      "tag": "section",
+                      "children": [
+                        {
+                          "kind": "HtmlText",
+                          "line": 21,
+                          "column": 53,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 23,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "product-card"
+                          },
+                          "tag": "article",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 23,
+                              "column": 39,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 25,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "aria-label": "No product image",
+                                "class": "image-placeholder"
+                              },
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 25,
+                                  "column": 74,
+                                  "text": "No image"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 25,
+                              "column": 88,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 27,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "class": "product-content"
+                              },
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 27,
+                                  "column": 42,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 28,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                  },
+                                  "tag": "h2",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 28,
+                                      "column": 21,
+                                      "text": "Laptop"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 28,
+                                  "column": 32,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 29,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "price"
+                                  },
+                                  "tag": "p",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 29,
+                                      "column": 34,
+                                      "text": "$"
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 29,
+                                      "column": 36,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                      },
+                                      "tag": "span",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 29,
+                                          "column": 41,
+                                          "text": "900.0"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 29,
+                                  "column": 57,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 30,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "description"
+                                  },
+                                  "tag": "p",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 30,
+                                      "column": 40,
+                                      "text": "A development laptop used as the first compiler data sample."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 30,
+                                  "column": 104,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 31,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "actions"
+                                  },
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 31,
+                                      "column": 38,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 32,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "href": "product_details.html?index=0"
+                                      },
+                                      "tag": "a",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 32,
+                                          "column": 60,
+                                          "text": "Details"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 32,
+                                      "column": 71,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 33,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "href": "edit_product.html?index=0"
+                                      },
+                                      "tag": "a",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 33,
+                                          "column": 57,
+                                          "text": "Edit"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 33,
+                                      "column": 65,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 34,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "data-confirm-delete": "",
+                                        "method": "post",
+                                        "action": "#delete-0"
+                                      },
+                                      "tag": "form",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 34,
+                                          "column": 80,
+                                          "text": ""
+                                        },
+                                        {
+                                          "kind": "HtmlElement",
+                                          "line": 35,
+                                          "column": 26,
+                                          "selfClosing": false,
+                                          "attributes": {
+                                            "class": "danger",
+                                            "type": "submit"
+                                          },
+                                          "tag": "button",
+                                          "children": [
+                                            {
+                                              "kind": "HtmlText",
+                                              "line": 35,
+                                              "column": 62,
+                                              "text": "Delete"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 35,
+                                          "column": 77,
+                                          "text": ""
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 36,
+                                      "column": 28,
+                                      "text": ""
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 37,
+                                  "column": 23,
+                                  "text": ""
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 38,
+                              "column": 19,
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 39,
+                          "column": 19,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 41,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "product-card"
+                          },
+                          "tag": "article",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 41,
+                              "column": 39,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 43,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "aria-label": "No product image",
+                                "class": "image-placeholder"
+                              },
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 43,
+                                  "column": 74,
+                                  "text": "No image"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 43,
+                              "column": 88,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 45,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "class": "product-content"
+                              },
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 45,
+                                  "column": 42,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 46,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                  },
+                                  "tag": "h2",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 46,
+                                      "column": 21,
+                                      "text": "Phone"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 46,
+                                  "column": 31,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 47,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "price"
+                                  },
+                                  "tag": "p",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 47,
+                                      "column": 34,
+                                      "text": "$"
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 47,
+                                      "column": 36,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                      },
+                                      "tag": "span",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 47,
+                                          "column": 41,
+                                          "text": "350.0"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 47,
+                                  "column": 57,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 48,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "description"
+                                  },
+                                  "tag": "p",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 48,
+                                      "column": 40,
+                                      "text": "A smart phone rendered from Python data through the Jinja AST."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 48,
+                                  "column": 106,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 49,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "actions"
+                                  },
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 49,
+                                      "column": 38,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 50,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "href": "product_details.html?index=1"
+                                      },
+                                      "tag": "a",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 50,
+                                          "column": 60,
+                                          "text": "Details"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 50,
+                                      "column": 71,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 51,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "href": "edit_product.html?index=1"
+                                      },
+                                      "tag": "a",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 51,
+                                          "column": 57,
+                                          "text": "Edit"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 51,
+                                      "column": 65,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 52,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "data-confirm-delete": "",
+                                        "method": "post",
+                                        "action": "#delete-1"
+                                      },
+                                      "tag": "form",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 52,
+                                          "column": 80,
+                                          "text": ""
+                                        },
+                                        {
+                                          "kind": "HtmlElement",
+                                          "line": 53,
+                                          "column": 26,
+                                          "selfClosing": false,
+                                          "attributes": {
+                                            "class": "danger",
+                                            "type": "submit"
+                                          },
+                                          "tag": "button",
+                                          "children": [
+                                            {
+                                              "kind": "HtmlText",
+                                              "line": 53,
+                                              "column": 62,
+                                              "text": "Delete"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 53,
+                                          "column": 77,
+                                          "text": ""
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 54,
+                                      "column": 28,
+                                      "text": ""
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 55,
+                                  "column": 23,
+                                  "text": ""
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 56,
+                              "column": 19,
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 57,
+                          "column": 19,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 59,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "product-card"
+                          },
+                          "tag": "article",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 59,
+                              "column": 39,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 61,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "aria-label": "No product image",
+                                "class": "image-placeholder"
+                              },
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 61,
+                                  "column": 74,
+                                  "text": "No image"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 61,
+                              "column": 88,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 63,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "class": "product-content"
+                              },
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 63,
+                                  "column": 42,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 64,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                  },
+                                  "tag": "h2",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 64,
+                                      "column": 21,
+                                      "text": "Camera"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 64,
+                                  "column": 32,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 65,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "price"
+                                  },
+                                  "tag": "p",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 65,
+                                      "column": 34,
+                                      "text": "$"
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 65,
+                                      "column": 36,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                      },
+                                      "tag": "span",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 65,
+                                          "column": 41,
+                                          "text": "520.0"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 65,
+                                  "column": 57,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 66,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "description"
+                                  },
+                                  "tag": "p",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 66,
+                                      "column": 40,
+                                      "text": "A camera item proving that generation is not hardcoded in Java."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 66,
+                                  "column": 107,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 67,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "actions"
+                                  },
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 67,
+                                      "column": 38,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 68,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "href": "product_details.html?index=2"
+                                      },
+                                      "tag": "a",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 68,
+                                          "column": 60,
+                                          "text": "Details"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 68,
+                                      "column": 71,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 69,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "href": "edit_product.html?index=2"
+                                      },
+                                      "tag": "a",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 69,
+                                          "column": 57,
+                                          "text": "Edit"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 69,
+                                      "column": 65,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 70,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "data-confirm-delete": "",
+                                        "method": "post",
+                                        "action": "#delete-2"
+                                      },
+                                      "tag": "form",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 70,
+                                          "column": 80,
+                                          "text": ""
+                                        },
+                                        {
+                                          "kind": "HtmlElement",
+                                          "line": 71,
+                                          "column": 26,
+                                          "selfClosing": false,
+                                          "attributes": {
+                                            "class": "danger",
+                                            "type": "submit"
+                                          },
+                                          "tag": "button",
+                                          "children": [
+                                            {
+                                              "kind": "HtmlText",
+                                              "line": 71,
+                                              "column": 62,
+                                              "text": "Delete"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 71,
+                                          "column": 77,
+                                          "text": ""
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 72,
+                                      "column": 28,
+                                      "text": ""
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 73,
+                                  "column": 23,
+                                  "text": ""
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 74,
+                              "column": 19,
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 75,
+                          "column": 19,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 77,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "product-card"
+                          },
+                          "tag": "article",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 77,
+                              "column": 39,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 79,
+                              "column": 14,
+                              "selfClosing": true,
+                              "attributes": {
+                                "alt": "phone94",
+                                "class": "product-image",
+                                "src": "uploads/ChatGPT_Image_Jan_3_2026_03_29_22_AM.png"
+                              },
+                              "tag": "img"
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 79,
+                              "column": 109,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 81,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "class": "product-content"
+                              },
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 81,
+                                  "column": 42,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 82,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                  },
+                                  "tag": "h2",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 82,
+                                      "column": 21,
+                                      "text": "phone94"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 82,
+                                  "column": 33,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 83,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "price"
+                                  },
+                                  "tag": "p",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 83,
+                                      "column": 34,
+                                      "text": "$"
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 83,
+                                      "column": 36,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                      },
+                                      "tag": "span",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 83,
+                                          "column": 41,
+                                          "text": "546346"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 83,
+                                  "column": 58,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 84,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "description"
+                                  },
+                                  "tag": "p",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 84,
+                                      "column": 40,
+                                      "text": "fgdfgdfgdfg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 84,
+                                  "column": 55,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 85,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "actions"
+                                  },
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 85,
+                                      "column": 38,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 86,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "href": "product_details.html?index=3"
+                                      },
+                                      "tag": "a",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 86,
+                                          "column": 60,
+                                          "text": "Details"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 86,
+                                      "column": 71,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 87,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "href": "edit_product.html?index=3"
+                                      },
+                                      "tag": "a",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 87,
+                                          "column": 57,
+                                          "text": "Edit"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 87,
+                                      "column": 65,
+                                      "text": ""
+                                    },
+                                    {
+                                      "kind": "HtmlElement",
+                                      "line": 88,
+                                      "column": 22,
+                                      "selfClosing": false,
+                                      "attributes": {
+                                        "data-confirm-delete": "",
+                                        "method": "post",
+                                        "action": "#delete-3"
+                                      },
+                                      "tag": "form",
+                                      "children": [
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 88,
+                                          "column": 80,
+                                          "text": ""
+                                        },
+                                        {
+                                          "kind": "HtmlElement",
+                                          "line": 89,
+                                          "column": 26,
+                                          "selfClosing": false,
+                                          "attributes": {
+                                            "class": "danger",
+                                            "type": "submit"
+                                          },
+                                          "tag": "button",
+                                          "children": [
+                                            {
+                                              "kind": "HtmlText",
+                                              "line": 89,
+                                              "column": 62,
+                                              "text": "Delete"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "kind": "HtmlText",
+                                          "line": 89,
+                                          "column": 77,
+                                          "text": ""
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 90,
+                                      "column": 28,
+                                      "text": ""
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 91,
+                                  "column": 23,
+                                  "text": ""
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 92,
+                              "column": 19,
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 93,
+                          "column": 19,
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 95,
+                      "column": 15,
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 97,
+                  "column": 8,
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 98,
+              "column": 8,
+              "text": ""
+            }
+          ]
+        },
+        {
+          "kind": "HtmlText",
+          "line": 99,
+          "column": 8,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "kind": "HtmlDocument",
+      "line": 1,
+      "column": 1,
+      "name": "add_product.html",
+      "children": [
+        {
+          "kind": "HtmlDoctype",
+          "line": 1,
+          "column": 1,
+          "value": "<!DOCTYPE html>"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 1,
+          "column": 16,
+          "text": ""
+        },
+        {
+          "kind": "HtmlElement",
+          "line": 2,
+          "column": 2,
+          "selfClosing": false,
+          "attributes": {
+            "lang": "en"
+          },
+          "tag": "html",
+          "children": [
+            {
+              "kind": "HtmlText",
+              "line": 2,
+              "column": 17,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 3,
+              "column": 2,
+              "selfClosing": false,
+              "attributes": {
+              },
+              "tag": "head",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 3,
+                  "column": 7,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 4,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "charset": "UTF-8"
+                  },
+                  "tag": "meta"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 4,
+                  "column": 27,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 5,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "content": "width=device-width, initial-scale=1.0",
+                    "name": "viewport"
+                  },
+                  "tag": "meta"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 5,
+                  "column": 75,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 6,
+                  "column": 6,
+                  "selfClosing": false,
+                  "attributes": {
+                  },
+                  "tag": "title",
+                  "children": [
+                    {
+                      "kind": "HtmlText",
+                      "line": 6,
+                      "column": 12,
+                      "text": "Add Product"
+                    }
+                  ]
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 6,
+                  "column": 31,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 7,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "rel": "stylesheet",
+                    "href": "style.css"
+                  },
+                  "tag": "link"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 7,
+                  "column": 45,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 8,
+                  "column": 6,
+                  "selfClosing": false,
+                  "attributes": {
+                    "src": "script.js",
+                    "defer": ""
+                  },
+                  "tag": "script"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 8,
+                  "column": 44,
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 9,
+              "column": 8,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 10,
+              "column": 2,
+              "selfClosing": false,
+              "attributes": {
+              },
+              "tag": "body",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 10,
+                  "column": 7,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 11,
+                  "column": 2,
+                  "selfClosing": false,
+                  "attributes": {
+                    "class": "page-shell narrow"
+                  },
+                  "tag": "main",
+                  "children": [
+                    {
+                      "kind": "HtmlText",
+                      "line": 11,
+                      "column": 33,
+                      "text": ""
+                    },
+                    {
+                      "kind": "HtmlElement",
+                      "line": 12,
+                      "column": 6,
+                      "selfClosing": false,
+                      "attributes": {
+                        "class": "topbar"
+                      },
+                      "tag": "header",
+                      "children": [
+                        {
+                          "kind": "HtmlText",
+                          "line": 12,
+                          "column": 28,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 13,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                          },
+                          "tag": "div",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 13,
+                              "column": 14,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 14,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "class": "eyebrow"
+                              },
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 14,
+                                  "column": 32,
+                                  "text": "Product Management"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 14,
+                              "column": 54,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 15,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                              },
+                              "tag": "h1",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 15,
+                                  "column": 17,
+                                  "text": "Add Product"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 15,
+                              "column": 33,
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 16,
+                          "column": 15,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 17,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "button secondary",
+                            "href": "index.html"
+                          },
+                          "tag": "a",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 17,
+                              "column": 55,
+                              "text": "Back"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 17,
+                          "column": 63,
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 18,
+                      "column": 14,
+                      "text": ""
+                    },
+                    {
+                      "kind": "HtmlElement",
+                      "line": 20,
+                      "column": 6,
+                      "selfClosing": false,
+                      "attributes": {
+                        "enctype": "multipart/form-data",
+                        "method": "post",
+                        "class": "card-form",
+                        "action": "#"
+                      },
+                      "tag": "form",
+                      "children": [
+                        {
+                          "kind": "HtmlText",
+                          "line": 20,
+                          "column": 84,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 21,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "for": "name"
+                          },
+                          "tag": "label",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 21,
+                              "column": 27,
+                              "text": "Name"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 21,
+                          "column": 39,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 22,
+                          "column": 10,
+                          "selfClosing": true,
+                          "attributes": {
+                            "maxlength": "100",
+                            "id": "name",
+                            "required": "",
+                            "type": "text",
+                            "name": "name"
+                          },
+                          "tag": "input"
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 22,
+                          "column": 75,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 24,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "for": "price"
+                          },
+                          "tag": "label",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 24,
+                              "column": 28,
+                              "text": "Price"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 24,
+                          "column": 41,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 25,
+                          "column": 10,
+                          "selfClosing": true,
+                          "attributes": {
+                            "id": "price",
+                            "type": "number",
+                            "name": "price",
+                            "step": "0.01",
+                            "required": "",
+                            "min": "0"
+                          },
+                          "tag": "input"
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 25,
+                          "column": 83,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 27,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "for": "description"
+                          },
+                          "tag": "label",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 27,
+                              "column": 34,
+                              "text": "Description"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 27,
+                          "column": 53,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 28,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "name": "description",
+                            "id": "description",
+                            "maxlength": "500",
+                            "rows": "5"
+                          },
+                          "tag": "textarea"
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 28,
+                          "column": 91,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 30,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "for": "image"
+                          },
+                          "tag": "label",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 30,
+                              "column": 28,
+                              "text": "Image"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 30,
+                          "column": 41,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 31,
+                          "column": 10,
+                          "selfClosing": true,
+                          "attributes": {
+                            "name": "image",
+                            "id": "image",
+                            "type": "file",
+                            "accept": "image/*"
+                          },
+                          "tag": "input"
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 31,
+                          "column": 69,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 33,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "type": "submit"
+                          },
+                          "tag": "button",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 33,
+                              "column": 31,
+                              "text": "Add Product"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 33,
+                          "column": 51,
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 34,
+                      "column": 12,
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 35,
+                  "column": 8,
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 36,
+              "column": 8,
+              "text": ""
+            }
+          ]
+        },
+        {
+          "kind": "HtmlText",
+          "line": 37,
+          "column": 8,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "kind": "HtmlDocument",
+      "line": 1,
+      "column": 1,
+      "name": "edit_product.html",
+      "children": [
+        {
+          "kind": "HtmlDoctype",
+          "line": 1,
+          "column": 1,
+          "value": "<!DOCTYPE html>"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 1,
+          "column": 16,
+          "text": ""
+        },
+        {
+          "kind": "HtmlElement",
+          "line": 2,
+          "column": 2,
+          "selfClosing": false,
+          "attributes": {
+            "lang": "en"
+          },
+          "tag": "html",
+          "children": [
+            {
+              "kind": "HtmlText",
+              "line": 2,
+              "column": 17,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 3,
+              "column": 2,
+              "selfClosing": false,
+              "attributes": {
+              },
+              "tag": "head",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 3,
+                  "column": 7,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 4,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "charset": "UTF-8"
+                  },
+                  "tag": "meta"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 4,
+                  "column": 27,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 5,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "content": "width=device-width, initial-scale=1.0",
+                    "name": "viewport"
+                  },
+                  "tag": "meta"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 5,
+                  "column": 75,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 6,
+                  "column": 6,
+                  "selfClosing": false,
+                  "attributes": {
+                  },
+                  "tag": "title",
+                  "children": [
+                    {
+                      "kind": "HtmlText",
+                      "line": 6,
+                      "column": 12,
+                      "text": "Edit Laptop"
+                    }
+                  ]
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 6,
+                  "column": 31,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 7,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "rel": "stylesheet",
+                    "href": "style.css"
+                  },
+                  "tag": "link"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 7,
+                  "column": 45,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 8,
+                  "column": 6,
+                  "selfClosing": false,
+                  "attributes": {
+                    "src": "script.js",
+                    "defer": ""
+                  },
+                  "tag": "script"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 8,
+                  "column": 44,
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 9,
+              "column": 8,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 10,
+              "column": 2,
+              "selfClosing": false,
+              "attributes": {
+              },
+              "tag": "body",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 10,
+                  "column": 7,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 11,
+                  "column": 2,
+                  "selfClosing": false,
+                  "attributes": {
+                    "class": "page-shell narrow"
+                  },
+                  "tag": "main",
+                  "children": [
+                    {
+                      "kind": "HtmlText",
+                      "line": 11,
+                      "column": 33,
+                      "text": ""
+                    },
+                    {
+                      "kind": "HtmlElement",
+                      "line": 12,
+                      "column": 6,
+                      "selfClosing": false,
+                      "attributes": {
+                        "class": "topbar"
+                      },
+                      "tag": "header",
+                      "children": [
+                        {
+                          "kind": "HtmlText",
+                          "line": 12,
+                          "column": 28,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 13,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                          },
+                          "tag": "div",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 13,
+                              "column": 14,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 14,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "class": "eyebrow"
+                              },
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 14,
+                                  "column": 32,
+                                  "text": "Product #0.0"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 14,
+                              "column": 48,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 15,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                              },
+                              "tag": "h1",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 15,
+                                  "column": 17,
+                                  "text": "Edit Product"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 15,
+                              "column": 34,
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 16,
+                          "column": 15,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 17,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "button secondary",
+                            "href": "index.html"
+                          },
+                          "tag": "a",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 17,
+                              "column": 55,
+                              "text": "Back"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 17,
+                          "column": 63,
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 18,
+                      "column": 14,
+                      "text": ""
+                    },
+                    {
+                      "kind": "HtmlElement",
+                      "line": 20,
+                      "column": 6,
+                      "selfClosing": false,
+                      "attributes": {
+                        "method": "post",
+                        "class": "card-form",
+                        "action": "#"
+                      },
+                      "tag": "form",
+                      "children": [
+                        {
+                          "kind": "HtmlText",
+                          "line": 20,
+                          "column": 54,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 21,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "for": "name"
+                          },
+                          "tag": "label",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 21,
+                              "column": 27,
+                              "text": "Name"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 21,
+                          "column": 39,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 22,
+                          "column": 10,
+                          "selfClosing": true,
+                          "attributes": {
+                            "id": "name",
+                            "type": "text",
+                            "name": "name",
+                            "value": "Laptop",
+                            "required": "",
+                            "maxlength": "100"
+                          },
+                          "tag": "input"
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 22,
+                          "column": 90,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 24,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "for": "price"
+                          },
+                          "tag": "label",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 24,
+                              "column": 28,
+                              "text": "Price"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 24,
+                          "column": 41,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 25,
+                          "column": 10,
+                          "selfClosing": true,
+                          "attributes": {
+                            "id": "price",
+                            "value": "900.0",
+                            "min": "0",
+                            "name": "price",
+                            "step": "0.01",
+                            "required": "",
+                            "type": "number"
+                          },
+                          "tag": "input"
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 25,
+                          "column": 97,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 27,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "for": "description"
+                          },
+                          "tag": "label",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 27,
+                              "column": 34,
+                              "text": "Description"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 27,
+                          "column": 53,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 28,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "name": "description",
+                            "id": "description",
+                            "maxlength": "500",
+                            "rows": "5"
+                          },
+                          "tag": "textarea",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 28,
+                              "column": 80,
+                              "text": "A development laptop used as the first compiler data sample."
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 28,
+                          "column": 151,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 30,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "type": "submit"
+                          },
+                          "tag": "button",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 30,
+                              "column": 31,
+                              "text": "Save Changes"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 30,
+                          "column": 52,
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 31,
+                      "column": 12,
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 32,
+                  "column": 8,
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 33,
+              "column": 8,
+              "text": ""
+            }
+          ]
+        },
+        {
+          "kind": "HtmlText",
+          "line": 34,
+          "column": 8,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "kind": "HtmlDocument",
+      "line": 1,
+      "column": 1,
+      "name": "product_details.html",
+      "children": [
+        {
+          "kind": "HtmlDoctype",
+          "line": 1,
+          "column": 1,
+          "value": "<!DOCTYPE html>"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 1,
+          "column": 16,
+          "text": ""
+        },
+        {
+          "kind": "HtmlElement",
+          "line": 2,
+          "column": 2,
+          "selfClosing": false,
+          "attributes": {
+            "lang": "en"
+          },
+          "tag": "html",
+          "children": [
+            {
+              "kind": "HtmlText",
+              "line": 2,
+              "column": 17,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 3,
+              "column": 2,
+              "selfClosing": false,
+              "attributes": {
+              },
+              "tag": "head",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 3,
+                  "column": 7,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 4,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "charset": "UTF-8"
+                  },
+                  "tag": "meta"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 4,
+                  "column": 27,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 5,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "content": "width=device-width, initial-scale=1.0",
+                    "name": "viewport"
+                  },
+                  "tag": "meta"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 5,
+                  "column": 75,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 6,
+                  "column": 6,
+                  "selfClosing": false,
+                  "attributes": {
+                  },
+                  "tag": "title",
+                  "children": [
+                    {
+                      "kind": "HtmlText",
+                      "line": 6,
+                      "column": 12,
+                      "text": "Laptop"
+                    }
+                  ]
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 6,
+                  "column": 26,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 7,
+                  "column": 6,
+                  "selfClosing": true,
+                  "attributes": {
+                    "rel": "stylesheet",
+                    "href": "style.css"
+                  },
+                  "tag": "link"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 7,
+                  "column": 45,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 8,
+                  "column": 6,
+                  "selfClosing": false,
+                  "attributes": {
+                    "src": "script.js",
+                    "defer": ""
+                  },
+                  "tag": "script"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 8,
+                  "column": 44,
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 9,
+              "column": 8,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 10,
+              "column": 2,
+              "selfClosing": false,
+              "attributes": {
+              },
+              "tag": "body",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 10,
+                  "column": 7,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 11,
+                  "column": 2,
+                  "selfClosing": false,
+                  "attributes": {
+                    "class": "page-shell narrow"
+                  },
+                  "tag": "main",
+                  "children": [
+                    {
+                      "kind": "HtmlText",
+                      "line": 11,
+                      "column": 33,
+                      "text": ""
+                    },
+                    {
+                      "kind": "HtmlElement",
+                      "line": 12,
+                      "column": 6,
+                      "selfClosing": false,
+                      "attributes": {
+                        "class": "topbar"
+                      },
+                      "tag": "header",
+                      "children": [
+                        {
+                          "kind": "HtmlText",
+                          "line": 12,
+                          "column": 28,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 13,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                          },
+                          "tag": "div",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 13,
+                              "column": 14,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 14,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "class": "eyebrow"
+                              },
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 14,
+                                  "column": 32,
+                                  "text": "Product #0.0"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 14,
+                              "column": 48,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 15,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                              },
+                              "tag": "h1",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 15,
+                                  "column": 17,
+                                  "text": "Laptop"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 15,
+                              "column": 28,
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 16,
+                          "column": 15,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 17,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "button secondary",
+                            "href": "index.html"
+                          },
+                          "tag": "a",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 17,
+                              "column": 55,
+                              "text": "Back"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 17,
+                          "column": 63,
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 18,
+                      "column": 14,
+                      "text": ""
+                    },
+                    {
+                      "kind": "HtmlElement",
+                      "line": 20,
+                      "column": 6,
+                      "selfClosing": false,
+                      "attributes": {
+                        "class": "details-card"
+                      },
+                      "tag": "article",
+                      "children": [
+                        {
+                          "kind": "HtmlText",
+                          "line": 20,
+                          "column": 35,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 22,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "image-placeholder details-placeholder"
+                          },
+                          "tag": "div",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 22,
+                              "column": 60,
+                              "text": "No image"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 22,
+                          "column": 74,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 24,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "price"
+                          },
+                          "tag": "p",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 24,
+                              "column": 26,
+                              "text": "Price: $"
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 24,
+                              "column": 35,
+                              "selfClosing": false,
+                              "attributes": {
+                              },
+                              "tag": "span",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 24,
+                                  "column": 40,
+                                  "text": "900.0"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 24,
+                          "column": 56,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 25,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "description"
+                          },
+                          "tag": "p",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 25,
+                              "column": 32,
+                              "text": "A development laptop used as the first compiler data sample."
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 25,
+                          "column": 96,
+                          "text": ""
+                        },
+                        {
+                          "kind": "HtmlElement",
+                          "line": 26,
+                          "column": 10,
+                          "selfClosing": false,
+                          "attributes": {
+                            "class": "actions"
+                          },
+                          "tag": "div",
+                          "children": [
+                            {
+                              "kind": "HtmlText",
+                              "line": 26,
+                              "column": 30,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 27,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "class": "button",
+                                "href": "edit_product.html"
+                              },
+                              "tag": "a",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 27,
+                                  "column": 56,
+                                  "text": "Edit"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 27,
+                              "column": 64,
+                              "text": ""
+                            },
+                            {
+                              "kind": "HtmlElement",
+                              "line": 28,
+                              "column": 14,
+                              "selfClosing": false,
+                              "attributes": {
+                                "data-confirm-delete": "",
+                                "method": "post",
+                                "action": "#"
+                              },
+                              "tag": "form",
+                              "children": [
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 28,
+                                  "column": 64,
+                                  "text": ""
+                                },
+                                {
+                                  "kind": "HtmlElement",
+                                  "line": 29,
+                                  "column": 18,
+                                  "selfClosing": false,
+                                  "attributes": {
+                                    "class": "danger",
+                                    "type": "submit"
+                                  },
+                                  "tag": "button",
+                                  "children": [
+                                    {
+                                      "kind": "HtmlText",
+                                      "line": 29,
+                                      "column": 54,
+                                      "text": "Delete Product"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "HtmlText",
+                                  "line": 29,
+                                  "column": 77,
+                                  "text": ""
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "HtmlText",
+                              "line": 30,
+                              "column": 20,
+                              "text": ""
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "HtmlText",
+                          "line": 31,
+                          "column": 15,
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 32,
+                      "column": 15,
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 33,
+                  "column": 8,
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 34,
+              "column": 8,
+              "text": ""
+            }
+          ]
+        },
+        {
+          "kind": "HtmlText",
+          "line": 35,
+          "column": 8,
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

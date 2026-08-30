@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Laptop</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+<main class="page-shell narrow">
+    <header class="topbar">
+        <div>
+            <p class="eyebrow">Product #0.0</p>
+            <h1>Edit Product</h1>
+        </div>
+        <a class="button secondary" href="index.html">Back</a>
+    </header>
+
+    <form class="card-form" method="post" action="#">
+        <label for="name">Name</label>
+        <input id="name" type="text" name="name" value="Laptop" required maxlength="100">
+
+        <label for="price">Price</label>
+        <input id="price" type="number" name="price" value="900.0" required min="0" step="0.01">
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="5" maxlength="500">A development laptop used as the first compiler data sample.</textarea>
+
+        <button type="submit">Save Changes</button>
+    </form>
+</main>
+</body>
+</html>

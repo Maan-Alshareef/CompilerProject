@@ -1,0 +1,7 @@
+ANTLR4 IMPLEMENTATION
+=====================
+Runtime version: 4.13.2
+Generated grammars: Python, Jinja, HTML, CSS
+Python indentation: INDENT/DEDENT are emitted by PythonLexer.g4 @members/nextToken().
+Parse tree conversion: generated parser -> *AstBuilder visitor -> project AST.
+Handwritten Lexer/Parser implementations: none in the execution path.

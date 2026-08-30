@@ -1,0 +1,1 @@
+ERROR [JINJA_UNKNOWN_ATTRIBUTE] compiler_samples/invalid_template.jinja:9:8 - Object 'product' has no attribute/key 'missing_field'.

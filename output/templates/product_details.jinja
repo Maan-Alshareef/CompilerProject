@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ product.name }}</title>
+    <link rel="stylesheet" href="{{ asset_prefix }}style.css">
+    <script defer src="{{ asset_prefix }}script.js"></script>
+</head>
+<body>
+<main class="page-shell narrow">
+    <header class="topbar">
+        <div>
+            <p class="eyebrow">Product #{{ index }}</p>
+            <h1>{{ product.name }}</h1>
+        </div>
+        <a class="button secondary" href="{{ back_url }}">Back</a>
+    </header>
+
+    <article class="details-card">
+        {% if product.image %}
+        <img class="details-image" src="{{ image_prefix }}{{ product.image }}" alt="{{ product.name }}">
+        {% else %}
+        <div class="image-placeholder details-placeholder">No image</div>
+        {% endif %}
+        <p class="price">Price: $<span>{{ product.price }}</span></p>
+        <p class="description">{{ product.description }}</p>
+        <div class="actions">
+            <a class="button" href="{{ edit_url }}">Edit</a>
+            <form method="post" action="{{ delete_action }}" data-confirm-delete>
+                <button class="danger" type="submit">Delete Product</button>
+            </form>
+        </div>
+    </article>
+</main>
+</body>
+</html>

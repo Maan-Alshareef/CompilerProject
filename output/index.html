@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Compiler</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+<main class="page-shell">
+    <header class="topbar">
+        <div>
+            <p class="eyebrow">Compiler 2 - Code Generation</p>
+            <h1>Products</h1>
+        </div>
+        <a class="button" href="add_product.html">Add Product</a>
+    </header>
+
+    
+    <section class="grid" aria-label="Product list">
+        
+        <article class="product-card">
+            
+            <div class="image-placeholder" aria-label="No product image">No image</div>
+            
+            <div class="product-content">
+                <h2>Laptop</h2>
+                <p class="price">$<span>900.0</span></p>
+                <p class="description">A development laptop used as the first compiler data sample.</p>
+                <div class="actions">
+                    <a href="product_details.html?index=0">Details</a>
+                    <a href="edit_product.html?index=0">Edit</a>
+                    <form method="post" action="#delete-0" data-confirm-delete>
+                        <button class="danger" type="submit">Delete</button>
+                    </form>
+                </div>
+            </div>
+        </article>
+        
+        <article class="product-card">
+            
+            <div class="image-placeholder" aria-label="No product image">No image</div>
+            
+            <div class="product-content">
+                <h2>Phone</h2>
+                <p class="price">$<span>350.0</span></p>
+                <p class="description">A smart phone rendered from Python data through the Jinja AST.</p>
+                <div class="actions">
+                    <a href="product_details.html?index=1">Details</a>
+                    <a href="edit_product.html?index=1">Edit</a>
+                    <form method="post" action="#delete-1" data-confirm-delete>
+                        <button class="danger" type="submit">Delete</button>
+                    </form>
+                </div>
+            </div>
+        </article>
+        
+        <article class="product-card">
+            
+            <div class="image-placeholder" aria-label="No product image">No image</div>
+            
+            <div class="product-content">
+                <h2>Camera</h2>
+                <p class="price">$<span>520.0</span></p>
+                <p class="description">A camera item proving that generation is not hardcoded in Java.</p>
+                <div class="actions">
+                    <a href="product_details.html?index=2">Details</a>
+                    <a href="edit_product.html?index=2">Edit</a>
+                    <form method="post" action="#delete-2" data-confirm-delete>
+                        <button class="danger" type="submit">Delete</button>
+                    </form>
+                </div>
+            </div>
+        </article>
+        
+        <article class="product-card">
+            
+            <img class="product-image" src="uploads/ChatGPT_Image_Jan_3_2026_03_29_22_AM.png" alt="phone94">
+            
+            <div class="product-content">
+                <h2>phone94</h2>
+                <p class="price">$<span>546346</span></p>
+                <p class="description">fgdfgdfgdfg</p>
+                <div class="actions">
+                    <a href="product_details.html?index=3">Details</a>
+                    <a href="edit_product.html?index=3">Edit</a>
+                    <form method="post" action="#delete-3" data-confirm-delete>
+                        <button class="danger" type="submit">Delete</button>
+                    </form>
+                </div>
+            </div>
+        </article>
+        
+    </section>
+    
+</main>
+</body>
+</html>

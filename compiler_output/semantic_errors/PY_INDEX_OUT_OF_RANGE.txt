@@ -1,0 +1,1 @@
+ERROR [PY_INDEX_OUT_OF_RANGE] compiler_samples/invalid_python.py:6:19 - Index 55 is outside list bounds 0..1.

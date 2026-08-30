@@ -1,0 +1,2 @@
+ERROR [JINJA_NOT_ITERABLE] compiler_samples/invalid_template.jinja:4:4 - Expression 'missing_products' is not a list or map and cannot be used in a for loop.
+ERROR [JINJA_NOT_ITERABLE] compiler_samples/invalid_template.jinja:11:4 - Expression 'product.name' is not a list or map and cannot be used in a for loop.

@@ -1,0 +1,55 @@
+FINAL PROJECT VALIDATION - ANTLR4 BUILD VERIFIED
+=================================================
+
+ANTLR4
+- ANTLR version: 4.13.2
+- Real ANTLR code generation: PASS
+- Generated Java sources: Python, Jinja, HTML and CSS Lexer/Parser + Visitors
+- Generated PythonLexer.java header confirms: "Generated from PythonLexer.g4 by ANTLR 4.13.2"
+- Handwritten Lexer/Parser implementations: none in src/main/java execution path
+- Runtime is packaged into build/flask-jinja-compiler.jar
+
+Python indentation
+- INDENT/DEDENT are emitted in PythonLexer.g4 @members/nextToken(), not by the parser
+- Current production app token stream: 19 INDENT, 19 DEDENT
+- Nested indentation test: PASS
+- Implicit line joining inside [], () and {}: PASS
+- Inconsistent indentation rejection: PASS
+
+Grammar fixes verified with the real ANTLR generator
+- JinjaLexer alternatives with lexer commands were grouped correctly
+- HtmlLexer unquoted ATTRIBUTE_VALUE no longer consumes name=value as one token
+
+Java compatibility
+- Compiler build target: Java 17 (--release 17)
+- Verified class-file major version: 61
+- javac -Xlint:all: 0 warnings
+- java -jar build/flask-jinja-compiler.jar: exit code 0
+
+Integration test
+- TEST_PROJECT / CompilerSmokeTest: PASS
+- Python source data changes propagate to generated HTML
+- All generated HTML pages parse successfully through the ANTLR HTML frontend
+- Required output and compiler_output artifacts are created
+- app.py, style.css and script.js are copied byte-for-byte
+- Test also passes when the project directory path contains spaces
+
+Semantic analysis
+- Production application: 0 errors, 0 warnings
+- Demonstration samples: 12 errors, 3 warnings
+- Covered inputs: Python, Jinja, HTML and CSS
+
+Deliverables
+- output/index.html, add_product.html, edit_product.html, product_details.html
+- compiler_output/ast_python.json, ast_jinja.json, ast_html.json, ast_css.json
+- compiler_output/tokens_python.txt and antlr_info.txt
+- compiler_output/semantic_report.txt/.json and generation_log.txt
+- Runnable generated Flask package inside output/
+- Arabic final report: docs/FINAL_REPORT_AR.pdf
+- ANTLR 4.13.2 complete JAR bundled in .tools/ for offline compiler builds
+
+Windows note
+- build.bat / TEST_PROJECT.bat were updated to quote javac source-file paths, including project paths containing spaces.
+- The Windows .bat files were not executed natively in this Linux validation environment; their equivalent shell build/test path passed completely.
+
+Only the group number, member names and GitHub URL remain for the students to fill in repository_and_members.txt.

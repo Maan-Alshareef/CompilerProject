@@ -1,0 +1,38 @@
+Flask/Jinja Compiler - Generation Log
+Project root: CompilerProject_ANTLR4_VERIFIED_FINAL
+Compiler run: 2026-08-26T11:11:17.120748500-07:00
+ANTLR runtime: 4.13.2
+
+render_template call: function=display_products, template=index.jinja, context=[products, asset_prefix, add_url, details_prefix, edit_prefix, delete_prefix, image_prefix], line=136
+render_template call: function=add_product, template=add_product.jinja, context=[asset_prefix, back_url, form_action], line=171
+render_template call: function=edit_product, template=edit_product.jinja, context=[product, index, asset_prefix, back_url, form_action], line=190
+render_template call: function=product_details, template=product_details.jinja, context=[product, index, asset_prefix, back_url, edit_url, delete_action, image_prefix], line=204
+
+Generation started: 2026-08-26T11:11:18.836179100-07:00
+Context source: evaluated Python AST variable 'compiler_pages'
+Symbol table usage in generation: NONE (semantic analysis only)
+
+Template: index.jinja
+  Output: index.html
+  Context keys: [products, asset_prefix, add_url, details_prefix, edit_prefix, delete_prefix, image_prefix]
+  HTML bytes: 3897
+  Semantic issues: 0
+Template: add_product.jinja
+  Output: add_product.html
+  Context keys: [asset_prefix, back_url, form_action]
+  HTML bytes: 1199
+  Semantic issues: 0
+Template: edit_product.jinja
+  Output: edit_product.html
+  Context keys: [product, index, asset_prefix, back_url, form_action]
+  HTML bytes: 1143
+  Semantic issues: 0
+Template: product_details.jinja
+  Output: product_details.html
+  Context keys: [product, index, asset_prefix, back_url, edit_url, delete_action, image_prefix]
+  HTML bytes: 1104
+  Semantic issues: 0
+
+Supporting files copied unchanged: app.py, style.css, script.js, requirements.txt, templates/, static/, uploads/
+
+Generation completed: 2026-08-26T11:11:19.701399500-07:00

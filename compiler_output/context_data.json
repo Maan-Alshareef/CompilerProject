@@ -1,0 +1,85 @@
+{
+  "pages": [
+    {
+      "template": "index.jinja",
+      "output": "index.html",
+      "context": {
+        "products": [
+          {
+            "name": "Laptop",
+            "price": 900.0,
+            "description": "A development laptop used as the first compiler data sample.",
+            "image": null
+          },
+          {
+            "name": "Phone",
+            "price": 350.0,
+            "description": "A smart phone rendered from Python data through the Jinja AST.",
+            "image": null
+          },
+          {
+            "name": "Camera",
+            "price": 520.0,
+            "description": "A camera item proving that generation is not hardcoded in Java.",
+            "image": null
+          },
+          {
+            "name": "phone94",
+            "price": "546346",
+            "description": "fgdfgdfgdfg",
+            "image": "ChatGPT_Image_Jan_3_2026_03_29_22_AM.png"
+          }
+        ],
+        "asset_prefix": "",
+        "add_url": "add_product.html",
+        "details_prefix": "product_details.html?index=",
+        "edit_prefix": "edit_product.html?index=",
+        "delete_prefix": "#delete-",
+        "image_prefix": "uploads/"
+      }
+    },
+    {
+      "template": "add_product.jinja",
+      "output": "add_product.html",
+      "context": {
+        "asset_prefix": "",
+        "back_url": "index.html",
+        "form_action": "#"
+      }
+    },
+    {
+      "template": "edit_product.jinja",
+      "output": "edit_product.html",
+      "context": {
+        "product": {
+          "name": "Laptop",
+          "price": 900.0,
+          "description": "A development laptop used as the first compiler data sample.",
+          "image": null
+        },
+        "index": 0.0,
+        "asset_prefix": "",
+        "back_url": "index.html",
+        "form_action": "#"
+      }
+    },
+    {
+      "template": "product_details.jinja",
+      "output": "product_details.html",
+      "context": {
+        "product": {
+          "name": "Laptop",
+          "price": 900.0,
+          "description": "A development laptop used as the first compiler data sample.",
+          "image": null
+        },
+        "index": 0.0,
+        "asset_prefix": "",
+        "back_url": "index.html",
+        "edit_url": "edit_product.html",
+        "delete_action": "#",
+        "image_prefix": "uploads/"
+      }
+    }
+  ]
+}

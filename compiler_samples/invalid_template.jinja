@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+{% for item in missing_products %}
+    <h2>{{ item.name }}</h2>
+{% endfor %}
+<p>{{ undefined_value }}</p>
+{% for product in products %}
+    <p>{{ product.missing_field }}</p>
+{% endfor %}
+{% for letter in product.name %}
+    <span>{{ letter }}</span>
+{% endfor %}
+</body>
+</html>

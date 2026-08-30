@@ -1,0 +1,37 @@
+{
+  "kind": "CssStylesheet",
+  "line": 1,
+  "column": 1,
+  "name": "compiler_samples/invalid_style.css",
+  "children": [
+    {
+      "kind": "CssRule",
+      "line": 1,
+      "column": 1,
+      "selector": ".sample-card",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 2,
+          "column": 5,
+          "property": "color",
+          "value": "#111111"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 3,
+          "column": 5,
+          "property": "padding",
+          "value": "12px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 4,
+          "column": 5,
+          "property": "color",
+          "value": "#222222"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+ERROR [PY_DUPLICATE_DICT_KEY] compiler_samples/invalid_python.py:7:30 - Duplicate dictionary key 'theme'.
+ERROR [PY_DUPLICATE_DICT_KEY] compiler_samples/invalid_python.py:13:5 - Duplicate dictionary key 'theme'.
+ERROR [PY_DUPLICATE_DICT_KEY] compiler_samples/invalid_python.py:14:5 - Duplicate dictionary key 'language'.

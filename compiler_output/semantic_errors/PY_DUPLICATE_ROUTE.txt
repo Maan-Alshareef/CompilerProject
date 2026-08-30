@@ -1,0 +1,1 @@
+ERROR [PY_DUPLICATE_ROUTE] compiler_samples/invalid_python.py:26:11 - Flask route '/duplicate' is declared more than once (function 'second_route').

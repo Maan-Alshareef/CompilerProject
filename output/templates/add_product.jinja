@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product</title>
+    <link rel="stylesheet" href="{{ asset_prefix }}style.css">
+    <script defer src="{{ asset_prefix }}script.js"></script>
+</head>
+<body>
+<main class="page-shell narrow">
+    <header class="topbar">
+        <div>
+            <p class="eyebrow">Product Management</p>
+            <h1>Add Product</h1>
+        </div>
+        <a class="button secondary" href="{{ back_url }}">Back</a>
+    </header>
+
+    <form class="card-form" method="post" action="{{ form_action }}" enctype="multipart/form-data">
+        <label for="name">Name</label>
+        <input id="name" type="text" name="name" required maxlength="100">
+
+        <label for="price">Price</label>
+        <input id="price" type="number" name="price" required min="0" step="0.01">
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="5" maxlength="500"></textarea>
+
+        <label for="image">Image</label>
+        <input id="image" type="file" name="image" accept="image/*">
+
+        <button type="submit">Add Product</button>
+    </form>
+</main>
+</body>
+</html>

@@ -1,0 +1,193 @@
+{
+  "kind": "HtmlDocument",
+  "line": 1,
+  "column": 1,
+  "name": "compiler_samples/invalid_page.html",
+  "children": [
+    {
+      "kind": "HtmlDoctype",
+      "line": 1,
+      "column": 1,
+      "value": "<!DOCTYPE html>"
+    },
+    {
+      "kind": "HtmlText",
+      "line": 1,
+      "column": 16,
+      "text": ""
+    },
+    {
+      "kind": "HtmlElement",
+      "line": 2,
+      "column": 2,
+      "selfClosing": false,
+      "attributes": {
+        "lang": "en"
+      },
+      "tag": "html",
+      "children": [
+        {
+          "kind": "HtmlText",
+          "line": 2,
+          "column": 17,
+          "text": ""
+        },
+        {
+          "kind": "HtmlElement",
+          "line": 3,
+          "column": 2,
+          "selfClosing": false,
+          "attributes": {
+          },
+          "tag": "head",
+          "children": [
+            {
+              "kind": "HtmlText",
+              "line": 3,
+              "column": 7,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 4,
+              "column": 6,
+              "selfClosing": true,
+              "attributes": {
+                "charset": "UTF-8"
+              },
+              "tag": "meta"
+            },
+            {
+              "kind": "HtmlText",
+              "line": 4,
+              "column": 27,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 5,
+              "column": 6,
+              "selfClosing": false,
+              "attributes": {
+              },
+              "tag": "title",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 5,
+                  "column": 12,
+                  "text": "Invalid Semantic Sample"
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 5,
+              "column": 43,
+              "text": ""
+            }
+          ]
+        },
+        {
+          "kind": "HtmlText",
+          "line": 6,
+          "column": 8,
+          "text": ""
+        },
+        {
+          "kind": "HtmlElement",
+          "line": 7,
+          "column": 2,
+          "selfClosing": false,
+          "attributes": {
+          },
+          "tag": "body",
+          "children": [
+            {
+              "kind": "HtmlText",
+              "line": 7,
+              "column": 7,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 8,
+              "column": 6,
+              "selfClosing": false,
+              "attributes": {
+                "id": "duplicate-card"
+              },
+              "tag": "section",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 8,
+                  "column": 34,
+                  "text": ""
+                },
+                {
+                  "kind": "HtmlElement",
+                  "line": 9,
+                  "column": 10,
+                  "selfClosing": true,
+                  "attributes": {
+                    "src": "first.png"
+                  },
+                  "tag": "img"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 9,
+                  "column": 30,
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 10,
+              "column": 15,
+              "text": ""
+            },
+            {
+              "kind": "HtmlElement",
+              "line": 11,
+              "column": 6,
+              "selfClosing": false,
+              "attributes": {
+                "id": "duplicate-card"
+              },
+              "tag": "article",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 11,
+                  "column": 34,
+                  "text": "Duplicate id value"
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 11,
+              "column": 62,
+              "text": ""
+            }
+          ]
+        },
+        {
+          "kind": "HtmlText",
+          "line": 12,
+          "column": 8,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "kind": "HtmlText",
+      "line": 13,
+      "column": 8,
+      "text": ""
+    }
+  ]
+}

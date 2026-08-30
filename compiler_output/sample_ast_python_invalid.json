@@ -1,0 +1,397 @@
+{
+  "kind": "PythonProgram",
+  "line": 1,
+  "column": 1,
+  "children": [
+    {
+      "kind": "FromImportStatement",
+      "line": 1,
+      "column": 1,
+      "module": "flask",
+      "names": [
+        "Flask"
+      ]
+    },
+    {
+      "kind": "FromImportStatement",
+      "line": 2,
+      "column": 1,
+      "module": "missing_module",
+      "names": [
+        "unavailable"
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 4,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 4,
+          "column": 1,
+          "identifier": "app"
+        },
+        {
+          "kind": "CallExpression",
+          "line": 4,
+          "column": 12,
+          "keywords": [
+          ],
+          "children": [
+            {
+              "kind": "Name",
+              "line": 4,
+              "column": 7,
+              "identifier": "Flask"
+            },
+            {
+              "kind": "Name",
+              "line": 4,
+              "column": 13,
+              "identifier": "__name__"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 5,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 5,
+          "column": 1,
+          "identifier": "values"
+        },
+        {
+          "kind": "ListLiteral",
+          "line": 5,
+          "column": 10,
+          "children": [
+            {
+              "kind": "Literal",
+              "line": 5,
+              "column": 11,
+              "value": 10.0
+            },
+            {
+              "kind": "Literal",
+              "line": 5,
+              "column": 15,
+              "value": 20.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 6,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 6,
+          "column": 1,
+          "identifier": "bad_index"
+        },
+        {
+          "kind": "Subscript",
+          "line": 6,
+          "column": 19,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 6,
+              "column": 13,
+              "identifier": "values"
+            },
+            {
+              "kind": "Literal",
+              "line": 6,
+              "column": 20,
+              "value": 55.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 7,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 7,
+          "column": 1,
+          "identifier": "settings"
+        },
+        {
+          "kind": "DictLiteral",
+          "line": 7,
+          "column": 12,
+          "entryCount": 2,
+          "children": [
+            {
+              "kind": "Literal",
+              "line": 7,
+              "column": 13,
+              "value": "theme"
+            },
+            {
+              "kind": "Literal",
+              "line": 7,
+              "column": 22,
+              "value": "dark"
+            },
+            {
+              "kind": "Literal",
+              "line": 7,
+              "column": 30,
+              "value": "theme"
+            },
+            {
+              "kind": "Literal",
+              "line": 7,
+              "column": 39,
+              "value": "light"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 8,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 8,
+          "column": 1,
+          "identifier": "bad_key"
+        },
+        {
+          "kind": "Subscript",
+          "line": 8,
+          "column": 19,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 8,
+              "column": 11,
+              "identifier": "settings"
+            },
+            {
+              "kind": "Literal",
+              "line": 8,
+              "column": 20,
+              "value": "language"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "line": 10,
+      "column": 1,
+      "children": [
+        {
+          "kind": "Name",
+          "line": 10,
+          "column": 1,
+          "identifier": "settings"
+        },
+        {
+          "kind": "DictLiteral",
+          "line": 10,
+          "column": 12,
+          "entryCount": 4,
+          "children": [
+            {
+              "kind": "Literal",
+              "line": 11,
+              "column": 5,
+              "value": "theme"
+            },
+            {
+              "kind": "Literal",
+              "line": 11,
+              "column": 14,
+              "value": "dark"
+            },
+            {
+              "kind": "Literal",
+              "line": 12,
+              "column": 5,
+              "value": "language"
+            },
+            {
+              "kind": "Literal",
+              "line": 12,
+              "column": 17,
+              "value": "en"
+            },
+            {
+              "kind": "Literal",
+              "line": 13,
+              "column": 5,
+              "value": "theme"
+            },
+            {
+              "kind": "Literal",
+              "line": 13,
+              "column": 14,
+              "value": "light"
+            },
+            {
+              "kind": "Literal",
+              "line": 14,
+              "column": 5,
+              "value": "language"
+            },
+            {
+              "kind": "Literal",
+              "line": 14,
+              "column": 17,
+              "value": "ar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 19,
+      "column": 1,
+      "name": "calculate",
+      "parameters": [
+        "value"
+      ],
+      "children": [
+        {
+          "kind": "ReturnStatement",
+          "line": 20,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Name",
+              "line": 20,
+              "column": 12,
+              "identifier": "unknown_total"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 23,
+      "column": 1,
+      "name": "first_route",
+      "parameters": [
+      ],
+      "children": [
+        {
+          "kind": "CallExpression",
+          "line": 22,
+          "column": 11,
+          "keywords": [
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 22,
+              "column": 5,
+              "name": "route",
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 22,
+                  "column": 2,
+                  "identifier": "app"
+                }
+              ]
+            },
+            {
+              "kind": "Literal",
+              "line": 22,
+              "column": 12,
+              "value": "/duplicate"
+            }
+          ]
+        },
+        {
+          "kind": "ReturnStatement",
+          "line": 24,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Literal",
+              "line": 24,
+              "column": 12,
+              "value": "first"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "FunctionDef",
+      "line": 27,
+      "column": 1,
+      "name": "second_route",
+      "parameters": [
+      ],
+      "children": [
+        {
+          "kind": "CallExpression",
+          "line": 26,
+          "column": 11,
+          "keywords": [
+          ],
+          "children": [
+            {
+              "kind": "AttributeAccess",
+              "line": 26,
+              "column": 5,
+              "name": "route",
+              "children": [
+                {
+                  "kind": "Name",
+                  "line": 26,
+                  "column": 2,
+                  "identifier": "app"
+                }
+              ]
+            },
+            {
+              "kind": "Literal",
+              "line": 26,
+              "column": 12,
+              "value": "/duplicate"
+            }
+          ]
+        },
+        {
+          "kind": "ReturnStatement",
+          "line": 28,
+          "column": 5,
+          "children": [
+            {
+              "kind": "Literal",
+              "line": 28,
+              "column": 12,
+              "value": "second"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

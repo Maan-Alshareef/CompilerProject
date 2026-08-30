@@ -1,0 +1,879 @@
+{
+  "kind": "CssStylesheet",
+  "line": 1,
+  "column": 1,
+  "name": "flask_app/static/style.css",
+  "children": [
+    {
+      "kind": "CssRule",
+      "line": 1,
+      "column": 1,
+      "selector": ":root",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 2,
+          "column": 5,
+          "property": "font-family",
+          "value": "Inter, Arial, sans-serif"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 3,
+          "column": 5,
+          "property": "color",
+          "value": "#172033"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 4,
+          "column": 5,
+          "property": "background",
+          "value": "#f4f7fb"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 5,
+          "column": 5,
+          "property": "font-synthesis",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 8,
+      "column": 1,
+      "selector": "*",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 9,
+          "column": 5,
+          "property": "box-sizing",
+          "value": "border-box"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 12,
+      "column": 1,
+      "selector": "body",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 13,
+          "column": 5,
+          "property": "margin",
+          "value": "0"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 14,
+          "column": 5,
+          "property": "min-height",
+          "value": "100vh"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 15,
+          "column": 5,
+          "property": "background",
+          "value": "linear-gradient(180deg, #eef3fb 0%, #f8fafc 100%)"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 18,
+      "column": 1,
+      "selector": ".page-shell",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 19,
+          "column": 5,
+          "property": "width",
+          "value": "min(1180px, calc(100% - 32px))"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 20,
+          "column": 5,
+          "property": "margin",
+          "value": "0 auto"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 21,
+          "column": 5,
+          "property": "padding",
+          "value": "40px 0 64px"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 24,
+      "column": 1,
+      "selector": ".page-shell.narrow",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 25,
+          "column": 5,
+          "property": "width",
+          "value": "min(760px, calc(100% - 32px))"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 28,
+      "column": 1,
+      "selector": ".topbar",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 29,
+          "column": 5,
+          "property": "display",
+          "value": "flex"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 30,
+          "column": 5,
+          "property": "align-items",
+          "value": "center"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 31,
+          "column": 5,
+          "property": "justify-content",
+          "value": "space-between"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 32,
+          "column": 5,
+          "property": "gap",
+          "value": "20px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 33,
+          "column": 5,
+          "property": "margin-bottom",
+          "value": "28px"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 36,
+      "column": 1,
+      "selector": ".eyebrow",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 37,
+          "column": 5,
+          "property": "margin",
+          "value": "0 0 6px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 38,
+          "column": 5,
+          "property": "color",
+          "value": "#52627a"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 39,
+          "column": 5,
+          "property": "font-size",
+          "value": "0.82rem"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 40,
+          "column": 5,
+          "property": "font-weight",
+          "value": "700"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 41,
+          "column": 5,
+          "property": "letter-spacing",
+          "value": "0.08em"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 42,
+          "column": 5,
+          "property": "text-transform",
+          "value": "uppercase"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 45,
+      "column": 1,
+      "selector": "h1,\nh2,\np",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 48,
+          "column": 5,
+          "property": "margin-top",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 51,
+      "column": 1,
+      "selector": "h1",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 52,
+          "column": 5,
+          "property": "margin-bottom",
+          "value": "0"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 53,
+          "column": 5,
+          "property": "font-size",
+          "value": "clamp(2rem, 5vw, 3.2rem)"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 56,
+      "column": 1,
+      "selector": "h2",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 57,
+          "column": 5,
+          "property": "font-size",
+          "value": "1.25rem"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 60,
+      "column": 1,
+      "selector": ".grid",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 61,
+          "column": 5,
+          "property": "display",
+          "value": "grid"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 62,
+          "column": 5,
+          "property": "grid-template-columns",
+          "value": "repeat(auto-fit, minmax(260px, 1fr))"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 63,
+          "column": 5,
+          "property": "gap",
+          "value": "20px"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 66,
+      "column": 1,
+      "selector": ".product-card,\n.card-form,\n.details-card,\n.empty-state",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 70,
+          "column": 5,
+          "property": "border",
+          "value": "1px solid #dce4ef"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 71,
+          "column": 5,
+          "property": "border-radius",
+          "value": "18px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 72,
+          "column": 5,
+          "property": "background",
+          "value": "#ffffff"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 73,
+          "column": 5,
+          "property": "box-shadow",
+          "value": "0 14px 40px rgba(32, 50, 75, 0.08)"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 76,
+      "column": 1,
+      "selector": ".product-card",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 77,
+          "column": 5,
+          "property": "overflow",
+          "value": "hidden"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 80,
+      "column": 1,
+      "selector": ".product-content,\n.card-form,\n.details-card,\n.empty-state",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 84,
+          "column": 5,
+          "property": "padding",
+          "value": "22px"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 87,
+      "column": 1,
+      "selector": ".product-image,\n.details-image,\n.image-placeholder",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 90,
+          "column": 5,
+          "property": "width",
+          "value": "100%"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 91,
+          "column": 5,
+          "property": "height",
+          "value": "210px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 92,
+          "column": 5,
+          "property": "object-fit",
+          "value": "cover"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 95,
+      "column": 1,
+      "selector": ".image-placeholder",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 96,
+          "column": 5,
+          "property": "display",
+          "value": "grid"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 97,
+          "column": 5,
+          "property": "place-items",
+          "value": "center"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 98,
+          "column": 5,
+          "property": "color",
+          "value": "#718096"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 99,
+          "column": 5,
+          "property": "background",
+          "value": "#edf2f7"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 100,
+          "column": 5,
+          "property": "font-weight",
+          "value": "700"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 103,
+      "column": 1,
+      "selector": ".details-placeholder",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 104,
+          "column": 5,
+          "property": "border-radius",
+          "value": "12px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 105,
+          "column": 5,
+          "property": "margin-bottom",
+          "value": "20px"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 108,
+      "column": 1,
+      "selector": ".price",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 109,
+          "column": 5,
+          "property": "color",
+          "value": "#1457d9"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 110,
+          "column": 5,
+          "property": "font-size",
+          "value": "1.08rem"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 111,
+          "column": 5,
+          "property": "font-weight",
+          "value": "800"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 114,
+      "column": 1,
+      "selector": ".description",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 115,
+          "column": 5,
+          "property": "min-height",
+          "value": "48px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 116,
+          "column": 5,
+          "property": "color",
+          "value": "#52627a"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 117,
+          "column": 5,
+          "property": "line-height",
+          "value": "1.6"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 120,
+      "column": 1,
+      "selector": ".actions",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 121,
+          "column": 5,
+          "property": "display",
+          "value": "flex"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 122,
+          "column": 5,
+          "property": "align-items",
+          "value": "center"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 123,
+          "column": 5,
+          "property": "flex-wrap",
+          "value": "wrap"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 124,
+          "column": 5,
+          "property": "gap",
+          "value": "10px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 125,
+          "column": 5,
+          "property": "margin-top",
+          "value": "20px"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 128,
+      "column": 1,
+      "selector": ".actions form",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 129,
+          "column": 5,
+          "property": "margin",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 132,
+      "column": 1,
+      "selector": "a",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 133,
+          "column": 5,
+          "property": "color",
+          "value": "#1457d9"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 134,
+          "column": 5,
+          "property": "text-decoration",
+          "value": "none"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 135,
+          "column": 5,
+          "property": "font-weight",
+          "value": "700"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 138,
+      "column": 1,
+      "selector": "a:hover",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 139,
+          "column": 5,
+          "property": "text-decoration",
+          "value": "underline"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 142,
+      "column": 1,
+      "selector": ".button,\nbutton",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 144,
+          "column": 5,
+          "property": "display",
+          "value": "inline-flex"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 145,
+          "column": 5,
+          "property": "align-items",
+          "value": "center"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 146,
+          "column": 5,
+          "property": "justify-content",
+          "value": "center"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 147,
+          "column": 5,
+          "property": "min-height",
+          "value": "42px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 148,
+          "column": 5,
+          "property": "padding",
+          "value": "10px 16px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 149,
+          "column": 5,
+          "property": "border",
+          "value": "0"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 150,
+          "column": 5,
+          "property": "border-radius",
+          "value": "10px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 151,
+          "column": 5,
+          "property": "color",
+          "value": "#ffffff"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 152,
+          "column": 5,
+          "property": "background",
+          "value": "#1457d9"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 153,
+          "column": 5,
+          "property": "font",
+          "value": "inherit"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 154,
+          "column": 5,
+          "property": "font-weight",
+          "value": "700"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 155,
+          "column": 5,
+          "property": "cursor",
+          "value": "pointer"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 158,
+      "column": 1,
+      "selector": ".button:hover",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 159,
+          "column": 5,
+          "property": "text-decoration",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 162,
+      "column": 1,
+      "selector": ".button.secondary",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 163,
+          "column": 5,
+          "property": "background",
+          "value": "#52627a"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 166,
+      "column": 1,
+      "selector": "button.danger",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 167,
+          "column": 5,
+          "property": "background",
+          "value": "#c53030"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 170,
+      "column": 1,
+      "selector": ".card-form label",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 171,
+          "column": 5,
+          "property": "display",
+          "value": "block"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 172,
+          "column": 5,
+          "property": "margin",
+          "value": "16px 0 7px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 173,
+          "column": 5,
+          "property": "font-weight",
+          "value": "750"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 176,
+      "column": 1,
+      "selector": ".card-form input,\n.card-form textarea",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 178,
+          "column": 5,
+          "property": "width",
+          "value": "100%"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 179,
+          "column": 5,
+          "property": "padding",
+          "value": "11px 12px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 180,
+          "column": 5,
+          "property": "border",
+          "value": "1px solid #cbd5e0"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 181,
+          "column": 5,
+          "property": "border-radius",
+          "value": "9px"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 182,
+          "column": 5,
+          "property": "background",
+          "value": "#ffffff"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 183,
+          "column": 5,
+          "property": "color",
+          "value": "#172033"
+        },
+        {
+          "kind": "CssDeclaration",
+          "line": 184,
+          "column": 5,
+          "property": "font",
+          "value": "inherit"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 187,
+      "column": 1,
+      "selector": ".card-form textarea",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 188,
+          "column": 5,
+          "property": "resize",
+          "value": "vertical"
+        }
+      ]
+    },
+    {
+      "kind": "CssRule",
+      "line": 191,
+      "column": 1,
+      "selector": ".card-form button",
+      "children": [
+        {
+          "kind": "CssDeclaration",
+          "line": 192,
+          "column": 5,
+          "property": "margin-top",
+          "value": "22px"
+        }
+      ]
+    }
+  ]
+}

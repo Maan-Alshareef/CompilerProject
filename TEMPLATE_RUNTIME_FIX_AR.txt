@@ -1,0 +1,14 @@
+إصلاح تشغيل Flask أثناء إعادة التوليد التلقائي
+
+المشكلة السابقة:
+كان Compiler يعيد إنشاء مجلد output بالكامل أثناء Auto Regeneration، بينما Flask يعمل من output/app.py ويحتاج output/templates، ما قد يؤدي إلى TemplateNotFound.
+
+الإصلاح:
+1) Flask يقرأ templates وstatic دائماً من flask_app/ (المصدر الثابت).
+2) Compiler لا يحذف output بالكامل أثناء إعادة التوليد، بل يكتب الملفات الناتجة ويدعمها in-place.
+3) RUN_COMPILER.bat اليدوي ما زال يعمل.
+4) Add / Edit / Delete تستمر في حفظ products إلى flask_app/app.py ثم تشغيل Compiler تلقائياً.
+
+اختبار الإصلاح:
+- ALL TESTS PASSED
+- AUTO_REGEN_SAFE_OUTPUT_TEST_PASSED

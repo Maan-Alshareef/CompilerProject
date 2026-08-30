@@ -1,0 +1,1 @@
+WARNING [CSS_DUPLICATE_PROPERTY] compiler_samples/invalid_style.css:4:5 - Property 'color' is repeated in selector '.sample-card'.

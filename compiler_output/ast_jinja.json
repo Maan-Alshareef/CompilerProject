@@ -1,0 +1,621 @@
+{
+  "templates": [
+    {
+      "kind": "JinjaTemplate",
+      "line": 1,
+      "column": 1,
+      "name": "index.jinja",
+      "children": [
+        {
+          "kind": "HtmlText",
+          "line": 1,
+          "column": 1,
+          "text": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta name=\"vi..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 7,
+          "column": 34,
+          "expression": "asset_prefix"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 7,
+          "column": 52,
+          "text": "style.css\"> <script defer src=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 8,
+          "column": 24,
+          "expression": "asset_prefix"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 8,
+          "column": 42,
+          "text": "script.js\"></script> </head> <body> <main class=\"page-shell\"> <header class=\"..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 17,
+          "column": 33,
+          "expression": "add_url"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 17,
+          "column": 46,
+          "text": "\">Add Product</a> </header>"
+        },
+        {
+          "kind": "JinjaIf",
+          "line": 20,
+          "column": 8,
+          "condition": "products",
+          "children": [
+            {
+              "kind": "HtmlText",
+              "line": 20,
+              "column": 22,
+              "text": "<section class=\"grid\" aria-label=\"Product list\">"
+            },
+            {
+              "kind": "JinjaFor",
+              "line": 22,
+              "column": 12,
+              "variable": "product",
+              "iterable": "products",
+              "children": [
+                {
+                  "kind": "HtmlText",
+                  "line": 22,
+                  "column": 38,
+                  "text": "<article class=\"product-card\">"
+                },
+                {
+                  "kind": "JinjaIf",
+                  "line": 24,
+                  "column": 16,
+                  "condition": "product.image",
+                  "children": [
+                    {
+                      "kind": "HtmlText",
+                      "line": 24,
+                      "column": 35,
+                      "text": "<img class=\"product-image\" src=\""
+                    },
+                    {
+                      "kind": "JinjaVariable",
+                      "line": 25,
+                      "column": 45,
+                      "expression": "image_prefix"
+                    },
+                    {
+                      "kind": "JinjaVariable",
+                      "line": 25,
+                      "column": 63,
+                      "expression": "product.image"
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 25,
+                      "column": 82,
+                      "text": "\" alt=\""
+                    },
+                    {
+                      "kind": "JinjaVariable",
+                      "line": 25,
+                      "column": 89,
+                      "expression": "product.name"
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 25,
+                      "column": 107,
+                      "text": "\">"
+                    },
+                    {
+                      "kind": "HtmlText",
+                      "line": 26,
+                      "column": 23,
+                      "text": "<div class=\"image-placeholder\" aria-label=\"No product image\">No image</div>"
+                    }
+                  ]
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 28,
+                  "column": 24,
+                  "text": "<div class=\"product-content\"> <h2>"
+                },
+                {
+                  "kind": "JinjaVariable",
+                  "line": 30,
+                  "column": 21,
+                  "expression": "product.name"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 30,
+                  "column": 39,
+                  "text": "</h2> <p class=\"price\">$<span>"
+                },
+                {
+                  "kind": "JinjaVariable",
+                  "line": 31,
+                  "column": 41,
+                  "expression": "product.price"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 31,
+                  "column": 60,
+                  "text": "</span></p> <p class=\"description\">"
+                },
+                {
+                  "kind": "JinjaVariable",
+                  "line": 32,
+                  "column": 40,
+                  "expression": "product.description"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 32,
+                  "column": 65,
+                  "text": "</p> <div class=\"actions\"> <a href=\""
+                },
+                {
+                  "kind": "JinjaVariable",
+                  "line": 34,
+                  "column": 30,
+                  "expression": "details_prefix"
+                },
+                {
+                  "kind": "JinjaVariable",
+                  "line": 34,
+                  "column": 50,
+                  "expression": "loop.index0"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 34,
+                  "column": 67,
+                  "text": "\">Details</a> <a href=\""
+                },
+                {
+                  "kind": "JinjaVariable",
+                  "line": 35,
+                  "column": 30,
+                  "expression": "edit_prefix"
+                },
+                {
+                  "kind": "JinjaVariable",
+                  "line": 35,
+                  "column": 47,
+                  "expression": "loop.index0"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 35,
+                  "column": 64,
+                  "text": "\">Edit</a> <form method=\"post\" action=\""
+                },
+                {
+                  "kind": "JinjaVariable",
+                  "line": 36,
+                  "column": 49,
+                  "expression": "delete_prefix"
+                },
+                {
+                  "kind": "JinjaVariable",
+                  "line": 36,
+                  "column": 68,
+                  "expression": "loop.index0"
+                },
+                {
+                  "kind": "HtmlText",
+                  "line": 36,
+                  "column": 85,
+                  "text": "\" data-confirm-delete> <button class=\"danger\" type=\"submit\">Delete</button> <..."
+                }
+              ]
+            },
+            {
+              "kind": "HtmlText",
+              "line": 42,
+              "column": 21,
+              "text": "</section>"
+            },
+            {
+              "kind": "HtmlText",
+              "line": 44,
+              "column": 15,
+              "text": "<section class=\"empty-state\"> <h2>No products yet</h2> <p>Add the first produ..."
+            }
+          ]
+        },
+        {
+          "kind": "HtmlText",
+          "line": 49,
+          "column": 16,
+          "text": "</main> </body> </html>"
+        }
+      ]
+    },
+    {
+      "kind": "JinjaTemplate",
+      "line": 1,
+      "column": 1,
+      "name": "add_product.jinja",
+      "children": [
+        {
+          "kind": "HtmlText",
+          "line": 1,
+          "column": 1,
+          "text": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta name=\"vi..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 7,
+          "column": 34,
+          "expression": "asset_prefix"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 7,
+          "column": 52,
+          "text": "style.css\"> <script defer src=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 8,
+          "column": 24,
+          "expression": "asset_prefix"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 8,
+          "column": 42,
+          "text": "script.js\"></script> </head> <body> <main class=\"page-shell narrow\"> <header ..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 17,
+          "column": 43,
+          "expression": "back_url"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 17,
+          "column": 57,
+          "text": "\">Back</a> </header> <form class=\"card-form\" method=\"post\" action=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 20,
+          "column": 51,
+          "expression": "form_action"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 20,
+          "column": 68,
+          "text": "\" enctype=\"multipart/form-data\"> <label for=\"name\">Name</label> <input id=\"na..."
+        }
+      ]
+    },
+    {
+      "kind": "JinjaTemplate",
+      "line": 1,
+      "column": 1,
+      "name": "edit_product.jinja",
+      "children": [
+        {
+          "kind": "HtmlText",
+          "line": 1,
+          "column": 1,
+          "text": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta name=\"vi..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 6,
+          "column": 17,
+          "expression": "product.name"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 6,
+          "column": 35,
+          "text": "</title> <link rel=\"stylesheet\" href=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 7,
+          "column": 34,
+          "expression": "asset_prefix"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 7,
+          "column": 52,
+          "text": "style.css\"> <script defer src=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 8,
+          "column": 24,
+          "expression": "asset_prefix"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 8,
+          "column": 42,
+          "text": "script.js\"></script> </head> <body> <main class=\"page-shell narrow\"> <header ..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 14,
+          "column": 41,
+          "expression": "index"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 14,
+          "column": 52,
+          "text": "</p> <h1>Edit Product</h1> </div> <a class=\"button secondary\" href=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 17,
+          "column": 43,
+          "expression": "back_url"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 17,
+          "column": 57,
+          "text": "\">Back</a> </header> <form class=\"card-form\" method=\"post\" action=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 20,
+          "column": 51,
+          "expression": "form_action"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 20,
+          "column": 68,
+          "text": "\"> <label for=\"name\">Name</label> <input id=\"name\" type=\"text\" name=\"name\" va..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 22,
+          "column": 57,
+          "expression": "product.name"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 22,
+          "column": 75,
+          "text": "\" required maxlength=\"100\"> <label for=\"price\">Price</label> <input id=\"price..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 25,
+          "column": 61,
+          "expression": "product.price"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 25,
+          "column": 80,
+          "text": "\" required min=\"0\" step=\"0.01\"> <label for=\"description\">Description</label> ..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 28,
+          "column": 80,
+          "expression": "product.description"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 28,
+          "column": 105,
+          "text": "</textarea> <button type=\"submit\">Save Changes</button> </form> </main> </bod..."
+        }
+      ]
+    },
+    {
+      "kind": "JinjaTemplate",
+      "line": 1,
+      "column": 1,
+      "name": "product_details.jinja",
+      "children": [
+        {
+          "kind": "HtmlText",
+          "line": 1,
+          "column": 1,
+          "text": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta name=\"vi..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 6,
+          "column": 12,
+          "expression": "product.name"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 6,
+          "column": 30,
+          "text": "</title> <link rel=\"stylesheet\" href=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 7,
+          "column": 34,
+          "expression": "asset_prefix"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 7,
+          "column": 52,
+          "text": "style.css\"> <script defer src=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 8,
+          "column": 24,
+          "expression": "asset_prefix"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 8,
+          "column": 42,
+          "text": "script.js\"></script> </head> <body> <main class=\"page-shell narrow\"> <header ..."
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 14,
+          "column": 41,
+          "expression": "index"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 14,
+          "column": 52,
+          "text": "</p> <h1>"
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 15,
+          "column": 17,
+          "expression": "product.name"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 15,
+          "column": 35,
+          "text": "</h1> </div> <a class=\"button secondary\" href=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 17,
+          "column": 43,
+          "expression": "back_url"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 17,
+          "column": 57,
+          "text": "\">Back</a> </header> <article class=\"details-card\">"
+        },
+        {
+          "kind": "JinjaIf",
+          "line": 21,
+          "column": 12,
+          "condition": "product.image",
+          "children": [
+            {
+              "kind": "HtmlText",
+              "line": 21,
+              "column": 31,
+              "text": "<img class=\"details-image\" src=\""
+            },
+            {
+              "kind": "JinjaVariable",
+              "line": 22,
+              "column": 41,
+              "expression": "image_prefix"
+            },
+            {
+              "kind": "JinjaVariable",
+              "line": 22,
+              "column": 59,
+              "expression": "product.image"
+            },
+            {
+              "kind": "HtmlText",
+              "line": 22,
+              "column": 78,
+              "text": "\" alt=\""
+            },
+            {
+              "kind": "JinjaVariable",
+              "line": 22,
+              "column": 85,
+              "expression": "product.name"
+            },
+            {
+              "kind": "HtmlText",
+              "line": 22,
+              "column": 103,
+              "text": "\">"
+            },
+            {
+              "kind": "HtmlText",
+              "line": 23,
+              "column": 19,
+              "text": "<div class=\"image-placeholder details-placeholder\">No image</div>"
+            }
+          ]
+        },
+        {
+          "kind": "HtmlText",
+          "line": 25,
+          "column": 20,
+          "text": "<p class=\"price\">Price: $<span>"
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 26,
+          "column": 40,
+          "expression": "product.price"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 26,
+          "column": 59,
+          "text": "</span></p> <p class=\"description\">"
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 27,
+          "column": 32,
+          "expression": "product.description"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 27,
+          "column": 57,
+          "text": "</p> <div class=\"actions\"> <a class=\"button\" href=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 29,
+          "column": 37,
+          "expression": "edit_url"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 29,
+          "column": 51,
+          "text": "\">Edit</a> <form method=\"post\" action=\""
+        },
+        {
+          "kind": "JinjaVariable",
+          "line": 30,
+          "column": 41,
+          "expression": "delete_action"
+        },
+        {
+          "kind": "HtmlText",
+          "line": 30,
+          "column": 60,
+          "text": "\" data-confirm-delete> <button class=\"danger\" type=\"submit\">Delete Product</b..."
+        }
+      ]
+    }
+  ]
+}
