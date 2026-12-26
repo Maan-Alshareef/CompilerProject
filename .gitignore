@@ -23,3 +23,8 @@ Thumbs.db
 .tools/
 build/generated-src/
 build/antlr-runtime/
+
+# IDE output and temporary build lists
+/out/
+/build/main-sources.txt
+/build/test-sources.txt

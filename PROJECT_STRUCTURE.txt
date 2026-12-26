@@ -1,4 +1,4 @@
-CompilerProject_Completed/
+CompilerProject/
 |-- src/main/java/compiler/       ANTLR frontends, AST builders, AST, semantics and generator
 |-- src/main/antlr/               Executable ANTLR4 Python/Jinja/HTML/CSS grammars
 |-- src/test/java/compiler/       Dependency-free integration test
@@ -7,11 +7,10 @@ CompilerProject_Completed/
 |-- output/                       Generated HTML and copied runnable support files
 |-- compiler_output/              AST JSON, symbol table, reports and generation log
 |-- docs/                         Final report, diagrams and interview guide
-|-- .tools/                       Bundled ANTLR 4.13.2 tool JAR (gitignored)
+|-- .tools/                       Downloaded ANTLR 4.13.2 tool JAR (gitignored)
 |-- build/                        Generated ANTLR Java, classes and runnable compiler JAR
 |-- RUN_COMPILER.bat              Rebuild and run the compiler on Windows
 |-- TEST_PROJECT.bat              Run the complete integration test on Windows
 |-- RUN_GENERATED_APP.bat         Run output/app.py on Windows
 |-- RUN_ALL.bat                   Compile, generate and run the generated package
-|-- README.md                     Full operating instructions
-`-- repository_and_members.txt    Fill group number, names and GitHub URL
+`-- README.md                     Full operating instructions
